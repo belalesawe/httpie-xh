@@ -1,0 +1,32 @@
+[package]
+name = "httpie-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "http"
+path = "src/main.rs"
+
+[[bin]]
+name = "httpie"
+path = "src/manager.rs"
+
+[dependencies]
+httpie-core = { path = "../httpie-core" }
+httpie-output = { path = "../httpie-output" }
+httpie-plugins = { path = "../httpie-plugins" }
+reqwest = { workspace = true }
+clap = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+atty = "0.2"
+serde_json = { workspace = true }
+directories = { workspace = true }
+
+[dev-dependencies]
+reqwest = { workspace = true }
+flate2 = { workspace = true }
