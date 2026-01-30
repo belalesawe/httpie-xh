@@ -76,7 +76,8 @@ fn test_compress_skip_negative_ratio() {
     };
 
     let mut builder = reqwest::blocking::Client::new().post("http://example.com");
-    let (result, was_compressed) = apply_compression(&mut builder, Some(body.clone()), &opts).unwrap();
+    let (result, was_compressed) =
+        apply_compression(&mut builder, Some(body.clone()), &opts).unwrap();
 
     // Should return original body (not compressed) when ratio is negative
     assert_eq!(
@@ -104,13 +105,17 @@ fn test_compress_force_with_negative_ratio() {
     };
 
     let mut builder = reqwest::blocking::Client::new().post("http://example.com");
-    let (result, was_compressed) = apply_compression(&mut builder, Some(body.clone()), &opts).unwrap();
+    let (result, was_compressed) =
+        apply_compression(&mut builder, Some(body.clone()), &opts).unwrap();
 
     // Should return compressed body (different from original)
     assert!(result.is_some());
     let compressed = result.unwrap();
     assert_ne!(compressed, body, "Should use compressed body when forced");
-    assert!(was_compressed, "Compression should have been applied when forced");
+    assert!(
+        was_compressed,
+        "Compression should have been applied when forced"
+    );
 }
 
 #[test]
@@ -158,7 +163,7 @@ fn test_content_encoding_header_with_compressible_data() {
     use reqwest::header::HeaderMap;
 
     let client = HttpClient::new().unwrap();
-    
+
     // Large repeating data that compresses well
     let large_body = "a".repeat(1000).into_bytes();
     let opts = RequestOptions {
@@ -169,15 +174,17 @@ fn test_content_encoding_header_with_compressible_data() {
         chunked: false,
         multipart: false,
     };
-    
-    let req = client.build_request(
-        reqwest::Method::POST,
-        "http://example.com",
-        Some(large_body),
-        HeaderMap::new(),
-        &opts,
-    ).unwrap();
-    
+
+    let req = client
+        .build_request(
+            reqwest::Method::POST,
+            "http://example.com",
+            Some(large_body),
+            HeaderMap::new(),
+            &opts,
+        )
+        .unwrap();
+
     // Should have Content-Encoding header set to "deflate"
     assert!(
         req.headers().contains_key("content-encoding"),
@@ -197,7 +204,7 @@ fn test_content_encoding_header_skipped_for_negative_ratio() {
     use reqwest::header::HeaderMap;
 
     let client = HttpClient::new().unwrap();
-    
+
     // Small data that doesn't compress well
     let small_body = b"foo=bar".to_vec();
     let opts = RequestOptions {
@@ -208,15 +215,17 @@ fn test_content_encoding_header_skipped_for_negative_ratio() {
         chunked: false,
         multipart: false,
     };
-    
-    let req = client.build_request(
-        reqwest::Method::POST,
-        "http://example.com",
-        Some(small_body),
-        HeaderMap::new(),
-        &opts,
-    ).unwrap();
-    
+
+    let req = client
+        .build_request(
+            reqwest::Method::POST,
+            "http://example.com",
+            Some(small_body),
+            HeaderMap::new(),
+            &opts,
+        )
+        .unwrap();
+
     // Should NOT have Content-Encoding header
     assert!(
         !req.headers().contains_key("content-encoding"),
@@ -231,7 +240,7 @@ fn test_content_encoding_header_forced() {
     use reqwest::header::HeaderMap;
 
     let client = HttpClient::new().unwrap();
-    
+
     // Small data that doesn't compress well, but force compression
     let small_body = b"foo=bar".to_vec();
     let opts = RequestOptions {
@@ -242,15 +251,17 @@ fn test_content_encoding_header_forced() {
         chunked: false,
         multipart: false,
     };
-    
-    let req = client.build_request(
-        reqwest::Method::POST,
-        "http://example.com",
-        Some(small_body),
-        HeaderMap::new(),
-        &opts,
-    ).unwrap();
-    
+
+    let req = client
+        .build_request(
+            reqwest::Method::POST,
+            "http://example.com",
+            Some(small_body),
+            HeaderMap::new(),
+            &opts,
+        )
+        .unwrap();
+
     // SHOULD have Content-Encoding header even with negative ratio
     assert!(
         req.headers().contains_key("content-encoding"),
