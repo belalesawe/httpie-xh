@@ -1,0 +1,49 @@
+[workspace]
+members = [
+    "httpie-core",
+    "httpie-output",
+    "httpie-plugins",
+    "httpie-cli",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.76"
+license = "BSD-3-Clause"
+authors = ["HTTPie Team"]
+
+[workspace.dependencies]
+# HTTP client
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls", "cookies", "gzip"] }
+# Compression
+flate2 = "1.0"
+# CLI parsing
+clap = { version = "4.5", features = ["derive", "env", "wrap_help"] }
+# JSON
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+# Terminal colors
+nu-ansi-term = "0.50"
+# Cookie store
+cookie_store = "0.21"
+# Directories
+directories = "5.0"
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+# Error handling
+anyhow = "1.0"
+thiserror = "1.0"
+# URL handling
+url = "2.5"
+# MIME types
+mime = "0.3"
+# HTTP types
+http = "1.0"
+# Base64
+base64 = "0.22"
+# Encoding
+encoding_rs = "0.8"
+chardetng = "0.1"
