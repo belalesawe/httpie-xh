@@ -1,0 +1,32 @@
+[package]
+name = "httpie-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[lib]
+name = "httpie_cli"
+path = "src/lib.rs"
+
+[[bin]]
+name = "http"
+path = "src/main.rs"
+
+[[bin]]
+name = "https"
+path = "src/https.rs"
+
+[[bin]]
+name = "httpie"
+path = "src/bin/httpie.rs"
+
+[dependencies]
+httpie-core = { path = "../httpie-core" }
+httpie-output = { path = "../httpie-output" }
+httpie-plugins = { path = "../httpie-plugins" }
+clap = { workspace = true }
+anyhow = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
