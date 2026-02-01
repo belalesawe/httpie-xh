@@ -1,48 +1,40 @@
-   0.200692429s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `build_script_build` is newer than we are 1769905232.853858650s > 1769899156.164880251s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ring-0.17.14"
-   0.201403019s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `build_script_build` is newer than we are 1769905234.733855251s > 1769899157.608877635s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustls-0.23.36"
-   0.203875139s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: stale: changed "/l2l/dst/httpie-xh/httpie-output/src/lib.rs"
-   0.203971179s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint:           (vs) "/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-output-8a43932ede315aec/dep-lib-httpie_output"
-   0.204013269s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint:                FileTime { seconds: 1769899036, nanos: 933096185 } < FileTime { seconds: 1769901525, nanos: 576547390 }
-   0.204595679s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: false }/TargetInner { ..: lib_target("httpie_cli", ["lib"], "/l2l/dst/httpie-xh/httpie-cli/src/lib.rs", Edition2021) }
-   0.204658859s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
-   0.210810298s  INFO prepare_target{force=false package_id=httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core) target="httpie_core"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("httpie_core", ["lib"], "/l2l/dst/httpie-xh/httpie-core/src/lib.rs", Edition2021) }
-   0.210874958s  INFO prepare_target{force=false package_id=httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core) target="httpie_core"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "reqwest" })
-   0.214288858s  INFO prepare_target{force=false package_id=reqwest v0.12.28 target="reqwest"}: cargo::core::compiler::fingerprint: fingerprint dirty for reqwest v0.12.28/Check { test: false }/TargetInner { ..: lib_target("reqwest", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/reqwest-0.12.28/src/lib.rs", Edition2021) }
-   0.214373178s  INFO prepare_target{force=false package_id=reqwest v0.12.28 target="reqwest"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "hyper_rustls" })
-   0.232965716s  INFO prepare_target{force=false package_id=hyper-rustls v0.27.7 target="hyper_rustls"}: cargo::core::compiler::fingerprint: fingerprint dirty for hyper-rustls v0.27.7/Check { test: false }/TargetInner { ..: lib_target("hyper_rustls", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-rustls-0.27.7/src/lib.rs", Edition2021) }
-   0.233063236s  INFO prepare_target{force=false package_id=hyper-rustls v0.27.7 target="hyper_rustls"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "tokio_rustls" })
-   0.235117256s  INFO prepare_target{force=false package_id=rustls v0.23.36 target="rustls"}: cargo::core::compiler::fingerprint: fingerprint dirty for rustls v0.23.36/Check { test: false }/TargetInner { ..: lib_target("rustls", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustls-0.23.36/src/lib.rs", Edition2021) }
-   0.235178076s  INFO prepare_target{force=false package_id=rustls v0.23.36 target="rustls"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "build_script_build", dep_mtime: FileTime { seconds: 1769905234, nanos: 733855251 }, max_mtime: FileTime { seconds: 1769899157, nanos: 608877635 } })
-   0.243181145s  INFO prepare_target{force=false package_id=ring v0.17.14 target="ring"}: cargo::core::compiler::fingerprint: fingerprint dirty for ring v0.17.14/Check { test: false }/TargetInner { ..: lib_target("ring", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ring-0.17.14/src/lib.rs", Edition2021) }
-   0.243224375s  INFO prepare_target{force=false package_id=ring v0.17.14 target="ring"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "build_script_build", dep_mtime: FileTime { seconds: 1769905232, nanos: 853858650 }, max_mtime: FileTime { seconds: 1769899156, nanos: 164880251 } })
-   0.245691835s  INFO prepare_target{force=false package_id=rustls-webpki v0.103.9 target="webpki"}: cargo::core::compiler::fingerprint: fingerprint dirty for rustls-webpki v0.103.9/Check { test: false }/TargetInner { ..: lib_target("webpki", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustls-webpki-0.103.9/src/lib.rs", Edition2021) }
-   0.245774595s  INFO prepare_target{force=false package_id=rustls-webpki v0.103.9 target="webpki"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "ring" })
-   0.246507655s  INFO prepare_target{force=false package_id=tokio-rustls v0.26.4 target="tokio_rustls"}: cargo::core::compiler::fingerprint: fingerprint dirty for tokio-rustls v0.26.4/Check { test: false }/TargetInner { ..: lib_target("tokio_rustls", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-rustls-0.26.4/src/lib.rs", Edition2021) }
-   0.246580475s  INFO prepare_target{force=false package_id=tokio-rustls v0.26.4 target="tokio_rustls"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "rustls" })
-   0.249592664s  INFO prepare_target{force=false package_id=httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output) target="httpie_output"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("httpie_output", ["lib"], "/l2l/dst/httpie-xh/httpie-output/src/lib.rs", Edition2021) }
-   0.249651604s  INFO prepare_target{force=false package_id=httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output) target="httpie_output"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleItem(ChangedFile { reference: "/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-output-8a43932ede315aec/dep-lib-httpie_output", reference_mtime: FileTime { seconds: 1769899036, nanos: 933096185 }, stale: "/l2l/dst/httpie-xh/httpie-output/src/lib.rs", stale_mtime: FileTime { seconds: 1769901525, nanos: 576547390 } }))
-   0.250367884s  INFO prepare_target{force=false package_id=httpie-plugins v0.1.0 (/l2l/dst/httpie-xh/httpie-plugins) target="httpie_plugins"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-plugins v0.1.0 (/l2l/dst/httpie-xh/httpie-plugins)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("httpie_plugins", ["lib"], "/l2l/dst/httpie-xh/httpie-plugins/src/lib.rs", Edition2021) }
-   0.250415884s  INFO prepare_target{force=false package_id=httpie-plugins v0.1.0 (/l2l/dst/httpie-xh/httpie-plugins) target="httpie_plugins"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "reqwest" })
-   0.251243794s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { ..: lib_target("httpie_cli", ["lib"], "/l2l/dst/httpie-xh/httpie-cli/src/lib.rs", Edition2021) }
-   0.251320934s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
-   0.252275364s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="http"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: false }/TargetInner { name: "http", doc: true, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/src/main.rs", Edition2021) }
-   0.252314054s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="http"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
-   0.253260954s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="http"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { name: "http", doc: true, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/src/main.rs", Edition2021) }
-   0.253318754s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="http"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
-   0.254205424s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: false }/TargetInner { name: "httpie", doc: true, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/src/bin/httpie.rs", Edition2021) }
-   0.254244194s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
-   0.255207954s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { name: "httpie", doc: true, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/src/bin/httpie.rs", Edition2021) }
-   0.255257963s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
-   0.256635533s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="https"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: false }/TargetInner { name: "https", doc: true, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/src/https.rs", Edition2021) }
-   0.256699394s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="https"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
-   0.257572233s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="https"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { name: "https", doc: true, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/src/https.rs", Edition2021) }
-   0.257592773s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="https"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
-   0.258774573s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_compress"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { kind: "test", name: "test_compress", benched: false, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/tests/test_compress.rs", Edition2021) }
-   0.258828093s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_compress"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
-   0.260215333s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_config"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { kind: "test", name: "test_config", benched: false, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/tests/test_config.rs", Edition2021) }
-   0.260269873s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_config"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
-   0.261871773s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_meta"}: cargo::core::compiler::fingerprint: fingerprint error for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { kind: "test", name: "test_meta", benched: false, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/tests/test_meta.rs", Edition2021) }
-   0.261946323s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_meta"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-cli-f1b08fea78690b8a/test-integration-test-test_meta`
+   0.160031244s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `utf8parse` is newer than we are 1769905388.381571124s > 1769905386.161575303s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-parse-0.2.7"
+   0.162095634s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `colorchoice` is newer than we are 1769905386.437574784s > 1769905386.153575319s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstream-0.6.21"
+   0.170657193s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `build_script_build` is newer than we are 1769906072.172303497s > 1769905387.297573165s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/num-traits-0.2.19"
+   0.172258483s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `libc` is newer than we are 1769905387.141573459s > 1769905386.533574603s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dirs-sys-0.4.1"
+   0.175466793s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `simd_adler32` is newer than we are 1769905387.861572103s > 1769905387.233573286s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.8.9"
+   0.177723932s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `powerfmt` is newer than we are 1769905387.309573142s > 1769905386.525574618s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/deranged-0.5.5"
+   0.181278722s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `zerofrom_derive` is newer than we are 1769906077.440293827s > 1769905388.465570966s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zerofrom-0.1.6"
+   0.181378562s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `yoke_derive` is newer than we are 1769906077.296294091s > 1769905388.417571056s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yoke-0.8.1"
+   0.182824252s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `displaydoc` is newer than we are 1769906077.100294451s > 1769905388.141571576s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tinystr-0.8.2"
+   0.183366772s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `displaydoc` is newer than we are 1769906077.100294451s > 1769905386.905573903s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_locale_core-2.1.1"
+   0.184182842s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `smallvec` is newer than we are 1769905387.869572088s > 1769905386.949573820s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.1.1"
+   0.185780851s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `smallvec` is newer than we are 1769905387.869572088s > 1769905387.057573617s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/idna-1.1.0"
+   0.188085301s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: stale: changed "/l2l/dst/httpie-xh/target/debug/build/serde_core-51581c1704d17ce7/out/private.rs"
+   0.188122651s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint:           (vs) "/l2l/dst/httpie-xh/target/debug/.fingerprint/serde_core-6b6976e8516dc994/dep-lib-serde_core"
+   0.188137861s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint:                FileTime { seconds: 1769905383, nanos: 721579898 } < FileTime { seconds: 1769905384, nanos: 541578353 }
+   0.188270121s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `serde_derive` is newer than we are 1769906078.820291294s > 1769905387.717572374s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228"
+   0.189749921s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `zmij` is newer than we are 1769905388.585570741s > 1769905387.853572118s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_json-1.0.149"
+   0.189803231s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `percent_encoding` is newer than we are 1769905387.301573157s > 1769905386.617574445s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/form_urlencoded-1.2.2"
+   0.191265371s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `futures_sink` is newer than we are 1769905386.625574430s > 1769905386.621574437s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-channel-0.3.31"
+   0.195697850s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `memchr` is newer than we are 1769905387.221573308s > 1769905386.649574384s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-util-0.3.31"
+   0.195778041s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `itoa` is newer than we are 1769905387.125573489s > 1769905386.717574257s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/http-1.4.0"
+   0.195846471s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `pin_project_lite` is newer than we are 1769905387.305573150s > 1769905386.753574189s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/http-body-util-0.1.3"
+   0.196805580s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `build_script_build` is newer than we are 1769906071.864304062s > 1769905386.753574189s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/httparse-1.10.1"
+   0.200192720s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `want` is newer than we are 1769905388.385571117s > 1769905386.805574091s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.8.1"
+   0.203208240s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `tracing_core` is newer than we are 1769905388.353571177s > 1769905388.329571223s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.44"
+   0.203281120s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `ipnet` is newer than we are 1769905387.069573594s > 1769905386.849574008s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-util-0.1.19"
+   0.203334680s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `libc` is newer than we are 1769905387.141573459s > 1769905386.709574272s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/getrandom-0.2.17"
+   0.204188270s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `build_script_build` is newer than we are 1769908989.767032672s > 1769905387.533572721s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ring-0.17.14"
+   0.205027859s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `zeroize` is newer than we are 1769905388.517570868s > 1769905387.701572405s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustls-pki-types-1.14.0"
+   0.205734779s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `build_script_build` is newer than we are 1769908991.527029489s > 1769905387.549572691s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustls-0.23.36"
+   0.205830419s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `tower_service` is newer than we are 1769905388.325571230s > 1769905386.837574031s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-rustls-0.27.7"
+   0.207152209s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `unicase` is newer than we are 1769905388.357571170s > 1769905387.233573286s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mime_guess-2.0.5"
+   0.209238259s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `tower_service` is newer than we are 1769905388.325571230s > 1769905388.313571253s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tower-0.5.3"
+   0.210373159s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `thiserror_impl` is newer than we are 1769906077.632293474s > 1769905387.981571877s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-1.0.69"
+   0.211177639s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `nu_ansi_term` is newer than we are 1769905387.269573218s > 1769905386.797574106s "/l2l/dst/httpie-xh/httpie-output"
+   0.211405549s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: fingerprint error for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: false }/TargetInner { ..: lib_target("httpie_cli", ["lib"], "/l2l/dst/httpie-xh/httpie-cli/src/lib.rs", Edition2021) }
+   0.211453249s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-cli-cd77eff93c02ffbb/lib-httpie_cli`
 
 Caused by:
     No such file or directory (os error 2)
@@ -84,25 +76,1236 @@ Stack backtrace:
   24: <unknown>
   25: __libc_start_main
   26: <unknown>
-   0.311497438s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_offline"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { kind: "test", name: "test_offline", benched: false, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/tests/test_offline.rs", Edition2021) }
-   0.311599508s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_offline"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
-   0.312887498s  INFO prepare_target{force=false package_id=httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core) target="httpie_core"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("httpie_core", ["lib"], "/l2l/dst/httpie-xh/httpie-core/src/lib.rs", Edition2021) }
-   0.312941368s  INFO prepare_target{force=false package_id=httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core) target="httpie_core"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "reqwest" })
-   0.313775468s  INFO prepare_target{force=false package_id=httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output) target="httpie_output"}: cargo::core::compiler::fingerprint: stale: changed "/l2l/dst/httpie-xh/httpie-output/src/lib.rs"
-   0.313806998s  INFO prepare_target{force=false package_id=httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output) target="httpie_output"}: cargo::core::compiler::fingerprint:           (vs) "/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-output-9a22d4b395522e04/dep-test-lib-httpie_output"
-   0.313823847s  INFO prepare_target{force=false package_id=httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output) target="httpie_output"}: cargo::core::compiler::fingerprint:                FileTime { seconds: 1769899036, nanos: 933096185 } < FileTime { seconds: 1769901525, nanos: 576547390 }
-   0.313991868s  INFO prepare_target{force=false package_id=httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output) target="httpie_output"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("httpie_output", ["lib"], "/l2l/dst/httpie-xh/httpie-output/src/lib.rs", Edition2021) }
-   0.314029268s  INFO prepare_target{force=false package_id=httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output) target="httpie_output"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleItem(ChangedFile { reference: "/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-output-9a22d4b395522e04/dep-test-lib-httpie_output", reference_mtime: FileTime { seconds: 1769899036, nanos: 933096185 }, stale: "/l2l/dst/httpie-xh/httpie-output/src/lib.rs", stale_mtime: FileTime { seconds: 1769901525, nanos: 576547390 } }))
-   0.314584517s  INFO prepare_target{force=false package_id=httpie-plugins v0.1.0 (/l2l/dst/httpie-xh/httpie-plugins) target="httpie_plugins"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-plugins v0.1.0 (/l2l/dst/httpie-xh/httpie-plugins)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("httpie_plugins", ["lib"], "/l2l/dst/httpie-xh/httpie-plugins/src/lib.rs", Edition2021) }
-   0.314633308s  INFO prepare_target{force=false package_id=httpie-plugins v0.1.0 (/l2l/dst/httpie-xh/httpie-plugins) target="httpie_plugins"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "reqwest" })
+   0.222917888s  INFO prepare_target{force=false package_id=clap v4.5.56 target="clap"}: cargo::core::compiler::fingerprint: fingerprint dirty for clap v4.5.56/Check { test: false }/TargetInner { benched: false, ..: lib_target("clap", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/clap-4.5.56/src/lib.rs", Edition2021) }
+   0.222958148s  INFO prepare_target{force=false package_id=clap v4.5.56 target="clap"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "clap_builder" })
+   0.224392167s  INFO prepare_target{force=false package_id=clap_builder v4.5.56 target="clap_builder"}: cargo::core::compiler::fingerprint: fingerprint dirty for clap_builder v4.5.56/Check { test: false }/TargetInner { benched: false, ..: lib_target("clap_builder", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/clap_builder-4.5.56/src/lib.rs", Edition2021) }
+   0.224439607s  INFO prepare_target{force=false package_id=clap_builder v4.5.56 target="clap_builder"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "anstream" })
+   0.226000657s  INFO prepare_target{force=false package_id=anstream v0.6.21 target="anstream"}: cargo::core::compiler::fingerprint: fingerprint dirty for anstream v0.6.21/Check { test: false }/TargetInner { ..: lib_target("anstream", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstream-0.6.21/src/lib.rs", Edition2021) }
+   0.226029047s  INFO prepare_target{force=false package_id=anstream v0.6.21 target="anstream"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "colorchoice", dep_mtime: FileTime { seconds: 1769905386, nanos: 437574784 }, max_mtime: FileTime { seconds: 1769905386, nanos: 153575319 } })
+   0.228176347s  INFO prepare_target{force=false package_id=anstyle-parse v0.2.7 target="anstyle_parse"}: cargo::core::compiler::fingerprint: fingerprint dirty for anstyle-parse v0.2.7/Check { test: false }/TargetInner { ..: lib_target("anstyle_parse", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-parse-0.2.7/src/lib.rs", Edition2021) }
+   0.228220267s  INFO prepare_target{force=false package_id=anstyle-parse v0.2.7 target="anstyle_parse"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "utf8parse", dep_mtime: FileTime { seconds: 1769905388, nanos: 381571124 }, max_mtime: FileTime { seconds: 1769905386, nanos: 161575303 } })
+   0.232295857s  INFO prepare_target{force=false package_id=httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core) target="httpie_core"}: cargo::core::compiler::fingerprint: fingerprint error for httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("httpie_core", ["lib"], "/l2l/dst/httpie-xh/httpie-core/src/lib.rs", Edition2021) }
+   0.232320777s  INFO prepare_target{force=false package_id=httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core) target="httpie_core"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-core-868569107b857899/lib-httpie_core`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  16: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  17: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  18: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  19: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  20: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  21: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  22: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  23: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  24: main
+  25: <unknown>
+  26: __libc_start_main
+  27: <unknown>
+   0.234695416s  INFO prepare_target{force=false package_id=chrono v0.4.43 target="chrono"}: cargo::core::compiler::fingerprint: fingerprint dirty for chrono v0.4.43/Check { test: false }/TargetInner { ..: lib_target("chrono", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/chrono-0.4.43/src/lib.rs", Edition2021) }
+   0.234739096s  INFO prepare_target{force=false package_id=chrono v0.4.43 target="chrono"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "num_traits" })
+   0.236775956s  INFO prepare_target{force=false package_id=num-traits v0.2.19 target="num_traits"}: cargo::core::compiler::fingerprint: fingerprint dirty for num-traits v0.2.19/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("num_traits", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/num-traits-0.2.19/src/lib.rs", Edition2021) }
+   0.236809126s  INFO prepare_target{force=false package_id=num-traits v0.2.19 target="num_traits"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "build_script_build", dep_mtime: FileTime { seconds: 1769906072, nanos: 172303497 }, max_mtime: FileTime { seconds: 1769905387, nanos: 297573165 } })
+   0.238517016s  INFO prepare_target{force=false package_id=directories v5.0.1 target="directories"}: cargo::core::compiler::fingerprint: fingerprint dirty for directories v5.0.1/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("directories", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/directories-5.0.1/src/lib.rs", Edition2015) }
+   0.238578076s  INFO prepare_target{force=false package_id=directories v5.0.1 target="directories"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "dirs_sys" })
+   0.239654746s  INFO prepare_target{force=false package_id=dirs-sys v0.4.1 target="dirs_sys"}: cargo::core::compiler::fingerprint: fingerprint dirty for dirs-sys v0.4.1/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("dirs_sys", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dirs-sys-0.4.1/src/lib.rs", Edition2015) }
+   0.239683316s  INFO prepare_target{force=false package_id=dirs-sys v0.4.1 target="dirs_sys"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "libc", dep_mtime: FileTime { seconds: 1769905387, nanos: 141573459 }, max_mtime: FileTime { seconds: 1769905386, nanos: 533574603 } })
+   0.242516146s  INFO prepare_target{force=false package_id=flate2 v1.1.8 target="flate2"}: cargo::core::compiler::fingerprint: fingerprint dirty for flate2 v1.1.8/Check { test: false }/TargetInner { ..: lib_target("flate2", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/flate2-1.1.8/src/lib.rs", Edition2018) }
+   0.242555256s  INFO prepare_target{force=false package_id=flate2 v1.1.8 target="flate2"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "miniz_oxide" })
+   0.244927735s  INFO prepare_target{force=false package_id=miniz_oxide v0.8.9 target="miniz_oxide"}: cargo::core::compiler::fingerprint: fingerprint dirty for miniz_oxide v0.8.9/Check { test: false }/TargetInner { ..: lib_target("miniz_oxide", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.8.9/src/lib.rs", Edition2021) }
+   0.244958095s  INFO prepare_target{force=false package_id=miniz_oxide v0.8.9 target="miniz_oxide"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "simd_adler32", dep_mtime: FileTime { seconds: 1769905387, nanos: 861572103 }, max_mtime: FileTime { seconds: 1769905387, nanos: 233573286 } })
+   0.246728945s  INFO prepare_target{force=false package_id=reqwest v0.12.28 target="reqwest"}: cargo::core::compiler::fingerprint: fingerprint error for reqwest v0.12.28/Check { test: false }/TargetInner { ..: lib_target("reqwest", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/reqwest-0.12.28/src/lib.rs", Edition2021) }
+   0.246751185s  INFO prepare_target{force=false package_id=reqwest v0.12.28 target="reqwest"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/reqwest-c89536da62094cc3/lib-reqwest`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   8: cargo::ops::cargo_compile::compile_ws
+   9: cargo::ops::cargo_compile::compile_with_exec
+  10: cargo::ops::cargo_compile::compile
+  11: cargo::commands::check::exec
+  12: <cargo::cli::Exec>::exec
+  13: cargo::main
+  14: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  15: std::rt::lang_start::<()>::{closure#0}
+  16: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  17: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  18: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  19: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  20: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  21: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  22: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  23: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  24: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  25: main
+  26: <unknown>
+  27: __libc_start_main
+  28: <unknown>
+   0.249426725s  INFO prepare_target{force=false package_id=cookie v0.18.1 target="cookie"}: cargo::core::compiler::fingerprint: fingerprint dirty for cookie v0.18.1/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("cookie", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.18.1/src/lib.rs", Edition2018) }
+   0.249449195s  INFO prepare_target{force=false package_id=cookie v0.18.1 target="cookie"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "time" })
+   0.251582854s  INFO prepare_target{force=false package_id=time v0.3.46 target="time"}: cargo::core::compiler::fingerprint: fingerprint dirty for time v0.3.46/Check { test: false }/TargetInner { benched: false, ..: lib_target("time", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-0.3.46/src/lib.rs", Edition2024) }
+   0.251614854s  INFO prepare_target{force=false package_id=time v0.3.46 target="time"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "deranged" })
+   0.252706664s  INFO prepare_target{force=false package_id=deranged v0.5.5 target="deranged"}: cargo::core::compiler::fingerprint: fingerprint dirty for deranged v0.5.5/Check { test: false }/TargetInner { ..: lib_target("deranged", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/deranged-0.5.5/src/lib.rs", Edition2021) }
+   0.252725155s  INFO prepare_target{force=false package_id=deranged v0.5.5 target="deranged"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "powerfmt", dep_mtime: FileTime { seconds: 1769905387, nanos: 309573142 }, max_mtime: FileTime { seconds: 1769905386, nanos: 525574618 } })
+   0.256187404s  INFO prepare_target{force=false package_id=cookie_store v0.22.0 target="cookie_store"}: cargo::core::compiler::fingerprint: fingerprint dirty for cookie_store v0.22.0/Check { test: false }/TargetInner { ..: lib_target("cookie_store", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie_store-0.22.0/src/lib.rs", Edition2021) }
+   0.256207854s  INFO prepare_target{force=false package_id=cookie_store v0.22.0 target="cookie_store"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "publicsuffix" })
+   0.257765084s  INFO prepare_target{force=false package_id=idna v1.1.0 target="idna"}: cargo::core::compiler::fingerprint: fingerprint dirty for idna v1.1.0/Check { test: false }/TargetInner { doctest: false, ..: lib_target("idna", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/idna-1.1.0/src/lib.rs", Edition2018) }
+   0.257786384s  INFO prepare_target{force=false package_id=idna v1.1.0 target="idna"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "smallvec", dep_mtime: FileTime { seconds: 1769905387, nanos: 869572088 }, max_mtime: FileTime { seconds: 1769905387, nanos: 57573617 } })
+   0.258758894s  INFO prepare_target{force=false package_id=idna_adapter v1.2.1 target="idna_adapter"}: cargo::core::compiler::fingerprint: fingerprint dirty for idna_adapter v1.2.1/Check { test: false }/TargetInner { ..: lib_target("idna_adapter", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/idna_adapter-1.2.1/src/lib.rs", Edition2021) }
+   0.258777854s  INFO prepare_target{force=false package_id=idna_adapter v1.2.1 target="idna_adapter"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "icu_normalizer" })
+   0.259822474s  INFO prepare_target{force=false package_id=icu_normalizer v2.1.1 target="icu_normalizer"}: cargo::core::compiler::fingerprint: fingerprint dirty for icu_normalizer v2.1.1/Check { test: false }/TargetInner { ..: lib_target("icu_normalizer", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.1.1/src/lib.rs", Edition2021) }
+   0.259841534s  INFO prepare_target{force=false package_id=icu_normalizer v2.1.1 target="icu_normalizer"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "smallvec", dep_mtime: FileTime { seconds: 1769905387, nanos: 869572088 }, max_mtime: FileTime { seconds: 1769905386, nanos: 949573820 } })
+   0.260892494s  INFO prepare_target{force=false package_id=icu_collections v2.1.1 target="icu_collections"}: cargo::core::compiler::fingerprint: fingerprint dirty for icu_collections v2.1.1/Check { test: false }/TargetInner { benched: false, ..: lib_target("icu_collections", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_collections-2.1.1/src/lib.rs", Edition2021) }
+   0.260912284s  INFO prepare_target{force=false package_id=icu_collections v2.1.1 target="icu_collections"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "yoke" })
+   0.262254284s  INFO prepare_target{force=false package_id=potential_utf v0.1.4 target="potential_utf"}: cargo::core::compiler::fingerprint: fingerprint dirty for potential_utf v0.1.4/Check { test: false }/TargetInner { ..: lib_target("potential_utf", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/potential_utf-0.1.4/src/lib.rs", Edition2021) }
+   0.262276984s  INFO prepare_target{force=false package_id=potential_utf v0.1.4 target="potential_utf"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "zerovec" })
+   0.263144064s  INFO prepare_target{force=false package_id=zerovec v0.11.5 target="zerovec"}: cargo::core::compiler::fingerprint: fingerprint dirty for zerovec v0.11.5/Check { test: false }/TargetInner { benched: false, ..: lib_target("zerovec", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zerovec-0.11.5/src/lib.rs", Edition2021) }
+   0.263160874s  INFO prepare_target{force=false package_id=zerovec v0.11.5 target="zerovec"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "yoke" })
+   0.264107423s  INFO prepare_target{force=false package_id=yoke v0.8.1 target="yoke"}: cargo::core::compiler::fingerprint: fingerprint dirty for yoke v0.8.1/Check { test: false }/TargetInner { ..: lib_target("yoke", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yoke-0.8.1/src/lib.rs", Edition2021) }
+   0.264126643s  INFO prepare_target{force=false package_id=yoke v0.8.1 target="yoke"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "yoke_derive", dep_mtime: FileTime { seconds: 1769906077, nanos: 296294091 }, max_mtime: FileTime { seconds: 1769905388, nanos: 417571056 } })
+   0.265510603s  INFO prepare_target{force=false package_id=zerofrom v0.1.6 target="zerofrom"}: cargo::core::compiler::fingerprint: fingerprint dirty for zerofrom v0.1.6/Check { test: false }/TargetInner { ..: lib_target("zerofrom", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zerofrom-0.1.6/src/lib.rs", Edition2021) }
+   0.265529493s  INFO prepare_target{force=false package_id=zerofrom v0.1.6 target="zerofrom"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "zerofrom_derive", dep_mtime: FileTime { seconds: 1769906077, nanos: 440293827 }, max_mtime: FileTime { seconds: 1769905388, nanos: 465570966 } })
+   0.267645343s  INFO prepare_target{force=false package_id=icu_provider v2.1.1 target="icu_provider"}: cargo::core::compiler::fingerprint: fingerprint dirty for icu_provider v2.1.1/Check { test: false }/TargetInner { benched: false, ..: lib_target("icu_provider", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_provider-2.1.1/src/lib.rs", Edition2021) }
+   0.267668063s  INFO prepare_target{force=false package_id=icu_provider v2.1.1 target="icu_provider"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "yoke" })
+   0.268717833s  INFO prepare_target{force=false package_id=icu_locale_core v2.1.1 target="icu_locale_core"}: cargo::core::compiler::fingerprint: fingerprint dirty for icu_locale_core v2.1.1/Check { test: false }/TargetInner { benched: false, ..: lib_target("icu_locale_core", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_locale_core-2.1.1/src/lib.rs", Edition2021) }
+   0.268735643s  INFO prepare_target{force=false package_id=icu_locale_core v2.1.1 target="icu_locale_core"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "displaydoc", dep_mtime: FileTime { seconds: 1769906077, nanos: 100294451 }, max_mtime: FileTime { seconds: 1769905386, nanos: 905573903 } })
+   0.270181023s  INFO prepare_target{force=false package_id=tinystr v0.8.2 target="tinystr"}: cargo::core::compiler::fingerprint: fingerprint dirty for tinystr v0.8.2/Check { test: false }/TargetInner { benched: false, ..: lib_target("tinystr", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tinystr-0.8.2/src/lib.rs", Edition2021) }
+   0.270202233s  INFO prepare_target{force=false package_id=tinystr v0.8.2 target="tinystr"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "displaydoc", dep_mtime: FileTime { seconds: 1769906077, nanos: 100294451 }, max_mtime: FileTime { seconds: 1769905388, nanos: 141571576 } })
+   0.271597643s  INFO prepare_target{force=false package_id=zerotrie v0.2.3 target="zerotrie"}: cargo::core::compiler::fingerprint: fingerprint dirty for zerotrie v0.2.3/Check { test: false }/TargetInner { benched: false, ..: lib_target("zerotrie", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zerotrie-0.2.3/src/lib.rs", Edition2021) }
+   0.271616243s  INFO prepare_target{force=false package_id=zerotrie v0.2.3 target="zerotrie"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "yoke" })
+   0.273485572s  INFO prepare_target{force=false package_id=icu_properties v2.1.2 target="icu_properties"}: cargo::core::compiler::fingerprint: fingerprint dirty for icu_properties v2.1.2/Check { test: false }/TargetInner { ..: lib_target("icu_properties", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_properties-2.1.2/src/lib.rs", Edition2021) }
+   0.273504132s  INFO prepare_target{force=false package_id=icu_properties v2.1.2 target="icu_properties"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "icu_locale_core" })
+   0.277021052s  INFO prepare_target{force=false package_id=publicsuffix v2.3.0 target="publicsuffix"}: cargo::core::compiler::fingerprint: fingerprint dirty for publicsuffix v2.3.0/Check { test: false }/TargetInner { ..: lib_target("publicsuffix", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/publicsuffix-2.3.0/src/lib.rs", Edition2018) }
+   0.277046842s  INFO prepare_target{force=false package_id=publicsuffix v2.3.0 target="publicsuffix"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "idna" })
+   0.279129522s  INFO prepare_target{force=false package_id=serde v1.0.228 target="serde"}: cargo::core::compiler::fingerprint: fingerprint dirty for serde v1.0.228/Check { test: false }/TargetInner { ..: lib_target("serde", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs", Edition2021) }
+   0.279152832s  INFO prepare_target{force=false package_id=serde v1.0.228 target="serde"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "serde_derive", dep_mtime: FileTime { seconds: 1769906078, nanos: 820291294 }, max_mtime: FileTime { seconds: 1769905387, nanos: 717572374 } })
+   0.281546631s  INFO prepare_target{force=false package_id=serde_core v1.0.228 target="serde_core"}: cargo::core::compiler::fingerprint: fingerprint dirty for serde_core v1.0.228/Check { test: false }/TargetInner { ..: lib_target("serde_core", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_core-1.0.228/src/lib.rs", Edition2021) }
+   0.281603121s  INFO prepare_target{force=false package_id=serde_core v1.0.228 target="serde_core"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleItem(ChangedFile { reference: "/l2l/dst/httpie-xh/target/debug/.fingerprint/serde_core-6b6976e8516dc994/dep-lib-serde_core", reference_mtime: FileTime { seconds: 1769905383, nanos: 721579898 }, stale: "/l2l/dst/httpie-xh/target/debug/build/serde_core-51581c1704d17ce7/out/private.rs", stale_mtime: FileTime { seconds: 1769905384, nanos: 541578353 } }))
+   0.283525441s  INFO prepare_target{force=false package_id=serde_json v1.0.149 target="serde_json"}: cargo::core::compiler::fingerprint: fingerprint dirty for serde_json v1.0.149/Check { test: false }/TargetInner { ..: lib_target("serde_json", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_json-1.0.149/src/lib.rs", Edition2021) }
+   0.283590271s  INFO prepare_target{force=false package_id=serde_json v1.0.149 target="serde_json"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "zmij", dep_mtime: FileTime { seconds: 1769905388, nanos: 585570741 }, max_mtime: FileTime { seconds: 1769905387, nanos: 853572118 } })
+   0.288120981s  INFO prepare_target{force=false package_id=url v2.5.8 target="url"}: cargo::core::compiler::fingerprint: fingerprint dirty for url v2.5.8/Check { test: false }/TargetInner { ..: lib_target("url", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.5.8/src/lib.rs", Edition2018) }
+   0.288171571s  INFO prepare_target{force=false package_id=url v2.5.8 target="url"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "form_urlencoded" })
+   0.289754211s  INFO prepare_target{force=false package_id=form_urlencoded v1.2.2 target="form_urlencoded"}: cargo::core::compiler::fingerprint: fingerprint dirty for form_urlencoded v1.2.2/Check { test: false }/TargetInner { tested: false, ..: lib_target("form_urlencoded", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/form_urlencoded-1.2.2/src/lib.rs", Edition2018) }
+   0.289788761s  INFO prepare_target{force=false package_id=form_urlencoded v1.2.2 target="form_urlencoded"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "percent_encoding", dep_mtime: FileTime { seconds: 1769905387, nanos: 301573157 }, max_mtime: FileTime { seconds: 1769905386, nanos: 617574445 } })
+   0.291379830s  INFO prepare_target{force=false package_id=futures-channel v0.3.31 target="futures_channel"}: cargo::core::compiler::fingerprint: fingerprint dirty for futures-channel v0.3.31/Check { test: false }/TargetInner { ..: lib_target("futures_channel", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-channel-0.3.31/src/lib.rs", Edition2018) }
+   0.291449161s  INFO prepare_target{force=false package_id=futures-channel v0.3.31 target="futures_channel"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "futures_sink", dep_mtime: FileTime { seconds: 1769905386, nanos: 625574430 }, max_mtime: FileTime { seconds: 1769905386, nanos: 621574437 } })
+   0.294172940s  INFO prepare_target{force=false package_id=futures-util v0.3.31 target="futures_util"}: cargo::core::compiler::fingerprint: fingerprint dirty for futures-util v0.3.31/Check { test: false }/TargetInner { ..: lib_target("futures_util", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-util-0.3.31/src/lib.rs", Edition2018) }
+   0.294198670s  INFO prepare_target{force=false package_id=futures-util v0.3.31 target="futures_util"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "memchr", dep_mtime: FileTime { seconds: 1769905387, nanos: 221573308 }, max_mtime: FileTime { seconds: 1769905386, nanos: 649574384 } })
+   0.298408150s  INFO prepare_target{force=false package_id=http v1.4.0 target="http"}: cargo::core::compiler::fingerprint: fingerprint dirty for http v1.4.0/Check { test: false }/TargetInner { ..: lib_target("http", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/http-1.4.0/src/lib.rs", Edition2021) }
+   0.298457640s  INFO prepare_target{force=false package_id=http v1.4.0 target="http"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "itoa", dep_mtime: FileTime { seconds: 1769905387, nanos: 125573489 }, max_mtime: FileTime { seconds: 1769905386, nanos: 717574257 } })
+   0.299728710s  INFO prepare_target{force=false package_id=http-body v1.0.1 target="http_body"}: cargo::core::compiler::fingerprint: fingerprint dirty for http-body v1.0.1/Check { test: false }/TargetInner { ..: lib_target("http_body", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/http-body-1.0.1/src/lib.rs", Edition2018) }
+   0.299822990s  INFO prepare_target{force=false package_id=http-body v1.0.1 target="http_body"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "http" })
+   0.301149659s  INFO prepare_target{force=false package_id=http-body-util v0.1.3 target="http_body_util"}: cargo::core::compiler::fingerprint: fingerprint dirty for http-body-util v0.1.3/Check { test: false }/TargetInner { ..: lib_target("http_body_util", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/http-body-util-0.1.3/src/lib.rs", Edition2018) }
+   0.301245119s  INFO prepare_target{force=false package_id=http-body-util v0.1.3 target="http_body_util"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "pin_project_lite", dep_mtime: FileTime { seconds: 1769905387, nanos: 305573150 }, max_mtime: FileTime { seconds: 1769905386, nanos: 753574189 } })
+   0.302685079s  INFO prepare_target{force=false package_id=hyper v1.8.1 target="hyper"}: cargo::core::compiler::fingerprint: fingerprint dirty for hyper v1.8.1/Check { test: false }/TargetInner { ..: lib_target("hyper", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-1.8.1/src/lib.rs", Edition2021) }
+   0.302984259s  INFO prepare_target{force=false package_id=hyper v1.8.1 target="hyper"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "want", dep_mtime: FileTime { seconds: 1769905388, nanos: 385571117 }, max_mtime: FileTime { seconds: 1769905386, nanos: 805574091 } })
+   0.305449879s  INFO prepare_target{force=false package_id=httparse v1.10.1 target="httparse"}: cargo::core::compiler::fingerprint: fingerprint dirty for httparse v1.10.1/Check { test: false }/TargetInner { benched: false, ..: lib_target("httparse", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/httparse-1.10.1/src/lib.rs", Edition2018) }
+   0.305524139s  INFO prepare_target{force=false package_id=httparse v1.10.1 target="httparse"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "build_script_build", dep_mtime: FileTime { seconds: 1769906071, nanos: 864304062 }, max_mtime: FileTime { seconds: 1769905386, nanos: 753574189 } })
+   0.310292859s  INFO prepare_target{force=false package_id=hyper-rustls v0.27.7 target="hyper_rustls"}: cargo::core::compiler::fingerprint: fingerprint dirty for hyper-rustls v0.27.7/Check { test: false }/TargetInner { ..: lib_target("hyper_rustls", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-rustls-0.27.7/src/lib.rs", Edition2021) }
+   0.310403649s  INFO prepare_target{force=false package_id=hyper-rustls v0.27.7 target="hyper_rustls"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "tower_service", dep_mtime: FileTime { seconds: 1769905388, nanos: 325571230 }, max_mtime: FileTime { seconds: 1769905386, nanos: 837574031 } })
+   0.312058468s  INFO prepare_target{force=false package_id=hyper-util v0.1.19 target="hyper_util"}: cargo::core::compiler::fingerprint: fingerprint dirty for hyper-util v0.1.19/Check { test: false }/TargetInner { ..: lib_target("hyper_util", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-util-0.1.19/src/lib.rs", Edition2021) }
+   0.312116829s  INFO prepare_target{force=false package_id=hyper-util v0.1.19 target="hyper_util"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "ipnet", dep_mtime: FileTime { seconds: 1769905387, nanos: 69573594 }, max_mtime: FileTime { seconds: 1769905386, nanos: 849574008 } })
+   0.314971828s  INFO prepare_target{force=false package_id=tracing v0.1.44 target="tracing"}: cargo::core::compiler::fingerprint: fingerprint dirty for tracing v0.1.44/Check { test: false }/TargetInner { ..: lib_target("tracing", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.44/src/lib.rs", Edition2018) }
+   0.315028398s  INFO prepare_target{force=false package_id=tracing v0.1.44 target="tracing"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "tracing_core", dep_mtime: FileTime { seconds: 1769905388, nanos: 353571177 }, max_mtime: FileTime { seconds: 1769905388, nanos: 329571223 } })
+   0.317861408s  INFO prepare_target{force=false package_id=rustls v0.23.36 target="rustls"}: cargo::core::compiler::fingerprint: fingerprint dirty for rustls v0.23.36/Check { test: false }/TargetInner { ..: lib_target("rustls", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustls-0.23.36/src/lib.rs", Edition2021) }
+   0.317928328s  INFO prepare_target{force=false package_id=rustls v0.23.36 target="rustls"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "build_script_build", dep_mtime: FileTime { seconds: 1769908991, nanos: 527029489 }, max_mtime: FileTime { seconds: 1769905387, nanos: 549572691 } })
+   0.319560678s  INFO prepare_target{force=false package_id=ring v0.17.14 target="ring"}: cargo::core::compiler::fingerprint: fingerprint dirty for ring v0.17.14/Check { test: false }/TargetInner { ..: lib_target("ring", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ring-0.17.14/src/lib.rs", Edition2021) }
+   0.319742038s  INFO prepare_target{force=false package_id=ring v0.17.14 target="ring"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "build_script_build", dep_mtime: FileTime { seconds: 1769908989, nanos: 767032672 }, max_mtime: FileTime { seconds: 1769905387, nanos: 533572721 } })
+   0.321218727s  INFO prepare_target{force=false package_id=getrandom v0.2.17 target="getrandom"}: cargo::core::compiler::fingerprint: fingerprint dirty for getrandom v0.2.17/Check { test: false }/TargetInner { ..: lib_target("getrandom", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/getrandom-0.2.17/src/lib.rs", Edition2018) }
+   0.321275827s  INFO prepare_target{force=false package_id=getrandom v0.2.17 target="getrandom"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "libc", dep_mtime: FileTime { seconds: 1769905387, nanos: 141573459 }, max_mtime: FileTime { seconds: 1769905386, nanos: 709574272 } })
+   0.323702517s  INFO prepare_target{force=false package_id=rustls-pki-types v1.14.0 target="rustls_pki_types"}: cargo::core::compiler::fingerprint: fingerprint dirty for rustls-pki-types v1.14.0/Check { test: false }/TargetInner { ..: lib_target("rustls_pki_types", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustls-pki-types-1.14.0/src/lib.rs", Edition2021) }
+   0.323748087s  INFO prepare_target{force=false package_id=rustls-pki-types v1.14.0 target="rustls_pki_types"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "zeroize", dep_mtime: FileTime { seconds: 1769905388, nanos: 517570868 }, max_mtime: FileTime { seconds: 1769905387, nanos: 701572405 } })
+   0.325465357s  INFO prepare_target{force=false package_id=rustls-webpki v0.103.9 target="webpki"}: cargo::core::compiler::fingerprint: fingerprint dirty for rustls-webpki v0.103.9/Check { test: false }/TargetInner { ..: lib_target("webpki", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustls-webpki-0.103.9/src/lib.rs", Edition2021) }
+   0.325513627s  INFO prepare_target{force=false package_id=rustls-webpki v0.103.9 target="webpki"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "ring" })
+   0.327196487s  INFO prepare_target{force=false package_id=tokio-rustls v0.26.4 target="tokio_rustls"}: cargo::core::compiler::fingerprint: fingerprint dirty for tokio-rustls v0.26.4/Check { test: false }/TargetInner { ..: lib_target("tokio_rustls", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-rustls-0.26.4/src/lib.rs", Edition2021) }
+   0.327239717s  INFO prepare_target{force=false package_id=tokio-rustls v0.26.4 target="tokio_rustls"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "rustls" })
+   0.328229227s  INFO prepare_target{force=false package_id=webpki-roots v1.0.5 target="webpki_roots"}: cargo::core::compiler::fingerprint: fingerprint dirty for webpki-roots v1.0.5/Check { test: false }/TargetInner { ..: lib_target("webpki_roots", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/webpki-roots-1.0.5/src/lib.rs", Edition2021) }
+   0.328274827s  INFO prepare_target{force=false package_id=webpki-roots v1.0.5 target="webpki_roots"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "pki_types" })
+   0.329425057s  INFO prepare_target{force=false package_id=mime_guess v2.0.5 target="mime_guess"}: cargo::core::compiler::fingerprint: fingerprint dirty for mime_guess v2.0.5/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("mime_guess", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mime_guess-2.0.5/src/lib.rs", Edition2015) }
+   0.329467597s  INFO prepare_target{force=false package_id=mime_guess v2.0.5 target="mime_guess"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "unicase", dep_mtime: FileTime { seconds: 1769905388, nanos: 357571170 }, max_mtime: FileTime { seconds: 1769905387, nanos: 233573286 } })
+   0.331916856s  INFO prepare_target{force=false package_id=serde_urlencoded v0.7.1 target="serde_urlencoded"}: cargo::core::compiler::fingerprint: fingerprint dirty for serde_urlencoded v0.7.1/Check { test: false }/TargetInner { name_inferred: true, tested: false, ..: lib_target("serde_urlencoded", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.1/src/lib.rs", Edition2018) }
+   0.331964077s  INFO prepare_target{force=false package_id=serde_urlencoded v0.7.1 target="serde_urlencoded"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "form_urlencoded" })
+   0.333841476s  INFO prepare_target{force=false package_id=tower v0.5.3 target="tower"}: cargo::core::compiler::fingerprint: fingerprint dirty for tower v0.5.3/Check { test: false }/TargetInner { ..: lib_target("tower", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tower-0.5.3/src/lib.rs", Edition2018) }
+   0.333880536s  INFO prepare_target{force=false package_id=tower v0.5.3 target="tower"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "tower_service", dep_mtime: FileTime { seconds: 1769905388, nanos: 325571230 }, max_mtime: FileTime { seconds: 1769905388, nanos: 313571253 } })
+   0.334949176s  INFO prepare_target{force=false package_id=tower-http v0.6.8 target="tower_http"}: cargo::core::compiler::fingerprint: fingerprint error for tower-http v0.6.8/Check { test: false }/TargetInner { ..: lib_target("tower_http", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tower-http-0.6.8/src/lib.rs", Edition2018) }
+   0.334986146s  INFO prepare_target{force=false package_id=tower-http v0.6.8 target="tower_http"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/tower-http-a4070d5b191b979d/lib-tower_http`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   9: cargo::ops::cargo_compile::compile_ws
+  10: cargo::ops::cargo_compile::compile_with_exec
+  11: cargo::ops::cargo_compile::compile
+  12: cargo::commands::check::exec
+  13: <cargo::cli::Exec>::exec
+  14: cargo::main
+  15: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  16: std::rt::lang_start::<()>::{closure#0}
+  17: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  18: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  19: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  20: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  21: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  22: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  23: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  24: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  25: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  26: main
+  27: <unknown>
+  28: __libc_start_main
+  29: <unknown>
+   0.335745766s  INFO prepare_target{force=false package_id=bitflags v2.10.0 target="bitflags"}: cargo::core::compiler::fingerprint: fingerprint error for bitflags v2.10.0/Check { test: false }/TargetInner { ..: lib_target("bitflags", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.10.0/src/lib.rs", Edition2021) }
+   0.335785326s  INFO prepare_target{force=false package_id=bitflags v2.10.0 target="bitflags"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/bitflags-a637a3c5c613a34f/lib-bitflags`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: cargo::core::compiler::compile
+   9: <cargo::core::compiler::build_runner::BuildRunner>::compile
+  10: cargo::ops::cargo_compile::compile_ws
+  11: cargo::ops::cargo_compile::compile_with_exec
+  12: cargo::ops::cargo_compile::compile
+  13: cargo::commands::check::exec
+  14: <cargo::cli::Exec>::exec
+  15: cargo::main
+  16: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  17: std::rt::lang_start::<()>::{closure#0}
+  18: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  19: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  20: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  21: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  23: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  24: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  25: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  26: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  27: main
+  28: <unknown>
+  29: __libc_start_main
+  30: <unknown>
+   0.337728016s  INFO prepare_target{force=false package_id=thiserror v1.0.69 target="thiserror"}: cargo::core::compiler::fingerprint: fingerprint dirty for thiserror v1.0.69/Check { test: false }/TargetInner { ..: lib_target("thiserror", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-1.0.69/src/lib.rs", Edition2021) }
+   0.337769996s  INFO prepare_target{force=false package_id=thiserror v1.0.69 target="thiserror"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "thiserror_impl", dep_mtime: FileTime { seconds: 1769906077, nanos: 632293474 }, max_mtime: FileTime { seconds: 1769905387, nanos: 981571877 } })
+   0.339292985s  INFO prepare_target{force=false package_id=httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output) target="httpie_output"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("httpie_output", ["lib"], "/l2l/dst/httpie-xh/httpie-output/src/lib.rs", Edition2021) }
+   0.339330346s  INFO prepare_target{force=false package_id=httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output) target="httpie_output"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "nu_ansi_term", dep_mtime: FileTime { seconds: 1769905387, nanos: 269573218 }, max_mtime: FileTime { seconds: 1769905386, nanos: 797574106 } })
+   0.340594475s  INFO prepare_target{force=false package_id=httpie-plugins v0.1.0 (/l2l/dst/httpie-xh/httpie-plugins) target="httpie_plugins"}: cargo::core::compiler::fingerprint: fingerprint error for httpie-plugins v0.1.0 (/l2l/dst/httpie-xh/httpie-plugins)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("httpie_plugins", ["lib"], "/l2l/dst/httpie-xh/httpie-plugins/src/lib.rs", Edition2021) }
+   0.340700965s  INFO prepare_target{force=false package_id=httpie-plugins v0.1.0 (/l2l/dst/httpie-xh/httpie-plugins) target="httpie_plugins"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-plugins-3420d0eaad2c5a05/lib-httpie_plugins`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  16: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  17: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  18: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  19: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  20: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  21: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  22: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  23: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  24: main
+  25: <unknown>
+  26: __libc_start_main
+  27: <unknown>
+   0.342018805s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: fingerprint error for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { ..: lib_target("httpie_cli", ["lib"], "/l2l/dst/httpie-xh/httpie-cli/src/lib.rs", Edition2021) }
+   0.342048945s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-cli-2b8a61c94384cde7/test-lib-httpie_cli`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: <cargo::cli::Exec>::exec
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  15: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  16: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  17: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  18: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  19: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  20: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  21: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  23: main
+  24: <unknown>
+  25: __libc_start_main
+  26: <unknown>
+   0.343242265s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="http"}: cargo::core::compiler::fingerprint: fingerprint error for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: false }/TargetInner { name: "http", doc: true, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/src/main.rs", Edition2021) }
+   0.343298175s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="http"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-cli-06ba0547a5b4b985/bin-http`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: <cargo::cli::Exec>::exec
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  15: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  16: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  17: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  18: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  19: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  20: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  21: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  23: main
+  24: <unknown>
+  25: __libc_start_main
+  26: <unknown>
+   0.344709445s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="http"}: cargo::core::compiler::fingerprint: fingerprint error for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { name: "http", doc: true, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/src/main.rs", Edition2021) }
+   0.344759045s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="http"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-cli-ac87b72e6782a688/test-bin-http`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: <cargo::cli::Exec>::exec
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  15: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  16: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  17: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  18: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  19: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  20: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  21: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  23: main
+  24: <unknown>
+  25: __libc_start_main
+  26: <unknown>
+   0.345934135s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie"}: cargo::core::compiler::fingerprint: fingerprint error for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: false }/TargetInner { name: "httpie", doc: true, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/src/bin/httpie.rs", Edition2021) }
+   0.345982705s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-cli-b04fd837752bb1b4/bin-httpie`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: <cargo::cli::Exec>::exec
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  15: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  16: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  17: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  18: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  19: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  20: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  21: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  23: main
+  24: <unknown>
+  25: __libc_start_main
+  26: <unknown>
+   0.347259045s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie"}: cargo::core::compiler::fingerprint: fingerprint error for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { name: "httpie", doc: true, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/src/bin/httpie.rs", Edition2021) }
+   0.347282945s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-cli-1f6678725e45e0bd/test-bin-httpie`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: <cargo::cli::Exec>::exec
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  15: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  16: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  17: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  18: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  19: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  20: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  21: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  23: main
+  24: <unknown>
+  25: __libc_start_main
+  26: <unknown>
+   0.348323625s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="https"}: cargo::core::compiler::fingerprint: fingerprint error for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: false }/TargetInner { name: "https", doc: true, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/src/https.rs", Edition2021) }
+   0.348387555s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="https"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-cli-aa28debb43fd3958/bin-https`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: <cargo::cli::Exec>::exec
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  15: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  16: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  17: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  18: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  19: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  20: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  21: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  23: main
+  24: <unknown>
+  25: __libc_start_main
+  26: <unknown>
+   0.349498934s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="https"}: cargo::core::compiler::fingerprint: fingerprint error for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { name: "https", doc: true, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/src/https.rs", Edition2021) }
+   0.349551884s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="https"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-cli-8ada0187c2bc03f0/test-bin-https`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: <cargo::cli::Exec>::exec
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  15: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  16: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  17: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  18: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  19: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  20: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  21: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  23: main
+  24: <unknown>
+  25: __libc_start_main
+  26: <unknown>
+   0.350661694s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_compress"}: cargo::core::compiler::fingerprint: fingerprint error for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { kind: "test", name: "test_compress", benched: false, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/tests/test_compress.rs", Edition2021) }
+   0.350689234s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_compress"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-cli-56b0ce7eaf417d53/test-integration-test-test_compress`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: <cargo::cli::Exec>::exec
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  15: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  16: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  17: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  18: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  19: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  20: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  21: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  23: main
+  24: <unknown>
+  25: __libc_start_main
+  26: <unknown>
+   0.351718494s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_config"}: cargo::core::compiler::fingerprint: fingerprint error for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { kind: "test", name: "test_config", benched: false, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/tests/test_config.rs", Edition2021) }
+   0.351741574s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_config"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-cli-71541dfe3e79cafb/test-integration-test-test_config`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: <cargo::cli::Exec>::exec
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  15: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  16: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  17: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  18: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  19: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  20: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  21: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  23: main
+  24: <unknown>
+  25: __libc_start_main
+  26: <unknown>
+   0.352789754s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_meta"}: cargo::core::compiler::fingerprint: fingerprint error for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { kind: "test", name: "test_meta", benched: false, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/tests/test_meta.rs", Edition2021) }
+   0.352813354s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_meta"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-cli-c8d3597df58a76f5/test-integration-test-test_meta`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: <cargo::cli::Exec>::exec
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  15: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  16: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  17: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  18: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  19: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  20: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  21: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  23: main
+  24: <unknown>
+  25: __libc_start_main
+  26: <unknown>
+   0.353940904s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_offline"}: cargo::core::compiler::fingerprint: fingerprint error for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { kind: "test", name: "test_offline", benched: false, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/tests/test_offline.rs", Edition2021) }
+   0.353964734s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_offline"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-cli-ef4f0e3d22a9c050/test-integration-test-test_offline`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: <cargo::cli::Exec>::exec
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  15: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  16: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  17: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  18: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  19: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  20: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  21: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  23: main
+  24: <unknown>
+  25: __libc_start_main
+  26: <unknown>
+   0.355399374s  INFO prepare_target{force=false package_id=httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core) target="httpie_core"}: cargo::core::compiler::fingerprint: fingerprint error for httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("httpie_core", ["lib"], "/l2l/dst/httpie-xh/httpie-core/src/lib.rs", Edition2021) }
+   0.355422324s  INFO prepare_target{force=false package_id=httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core) target="httpie_core"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-core-dbba2724cf8c9669/test-lib-httpie_core`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: <cargo::cli::Exec>::exec
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  15: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  16: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  17: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  18: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  19: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  20: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  21: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  23: main
+  24: <unknown>
+  25: __libc_start_main
+  26: <unknown>
+   0.356374584s  INFO prepare_target{force=false package_id=tempfile v3.24.0 target="tempfile"}: cargo::core::compiler::fingerprint: fingerprint error for tempfile v3.24.0/Check { test: false }/TargetInner { ..: lib_target("tempfile", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tempfile-3.24.0/src/lib.rs", Edition2021) }
+   0.356396584s  INFO prepare_target{force=false package_id=tempfile v3.24.0 target="tempfile"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/tempfile-911287d9d1c517e8/lib-tempfile`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  16: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  17: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  18: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  19: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  20: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  21: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  22: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  23: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  24: main
+  25: <unknown>
+  26: __libc_start_main
+  27: <unknown>
+   0.357023594s  INFO prepare_target{force=false package_id=fastrand v2.3.0 target="fastrand"}: cargo::core::compiler::fingerprint: fingerprint error for fastrand v2.3.0/Check { test: false }/TargetInner { ..: lib_target("fastrand", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fastrand-2.3.0/src/lib.rs", Edition2018) }
+   0.357044844s  INFO prepare_target{force=false package_id=fastrand v2.3.0 target="fastrand"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/fastrand-3964bb6aea7e3a12/lib-fastrand`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   8: cargo::ops::cargo_compile::compile_ws
+   9: cargo::ops::cargo_compile::compile_with_exec
+  10: cargo::ops::cargo_compile::compile
+  11: cargo::commands::check::exec
+  12: <cargo::cli::Exec>::exec
+  13: cargo::main
+  14: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  15: std::rt::lang_start::<()>::{closure#0}
+  16: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  17: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  18: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  19: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  20: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  21: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  22: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  23: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  24: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  25: main
+  26: <unknown>
+  27: __libc_start_main
+  28: <unknown>
+   0.357430194s  INFO prepare_target{force=false package_id=getrandom v0.3.4 target="getrandom"}: cargo::core::compiler::fingerprint: fingerprint error for getrandom v0.3.4/Check { test: false }/TargetInner { ..: lib_target("getrandom", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/getrandom-0.3.4/src/lib.rs", Edition2021) }
+   0.357450504s  INFO prepare_target{force=false package_id=getrandom v0.3.4 target="getrandom"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/getrandom-93df067c5b7d4388/lib-getrandom`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   8: cargo::ops::cargo_compile::compile_ws
+   9: cargo::ops::cargo_compile::compile_with_exec
+  10: cargo::ops::cargo_compile::compile
+  11: cargo::commands::check::exec
+  12: <cargo::cli::Exec>::exec
+  13: cargo::main
+  14: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  15: std::rt::lang_start::<()>::{closure#0}
+  16: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  17: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  18: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  19: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  20: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  21: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  22: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  23: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  24: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  25: main
+  26: <unknown>
+  27: __libc_start_main
+  28: <unknown>
+   0.358255814s  INFO prepare_target{force=false package_id=rustix v1.1.3 target="rustix"}: cargo::core::compiler::fingerprint: fingerprint error for rustix v1.1.3/Check { test: false }/TargetInner { ..: lib_target("rustix", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustix-1.1.3/src/lib.rs", Edition2021) }
+   0.358278034s  INFO prepare_target{force=false package_id=rustix v1.1.3 target="rustix"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/rustix-f2a3575358eb9d42/lib-rustix`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   8: cargo::ops::cargo_compile::compile_ws
+   9: cargo::ops::cargo_compile::compile_with_exec
+  10: cargo::ops::cargo_compile::compile
+  11: cargo::commands::check::exec
+  12: <cargo::cli::Exec>::exec
+  13: cargo::main
+  14: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  15: std::rt::lang_start::<()>::{closure#0}
+  16: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  17: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  18: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  19: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  20: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  21: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  22: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  23: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  24: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  25: main
+  26: <unknown>
+  27: __libc_start_main
+  28: <unknown>
+   0.358748334s  INFO prepare_target{force=false package_id=linux-raw-sys v0.11.0 target="linux_raw_sys"}: cargo::core::compiler::fingerprint: fingerprint error for linux-raw-sys v0.11.0/Check { test: false }/TargetInner { ..: lib_target("linux_raw_sys", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linux-raw-sys-0.11.0/src/lib.rs", Edition2021) }
+   0.358768764s  INFO prepare_target{force=false package_id=linux-raw-sys v0.11.0 target="linux_raw_sys"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/linux-raw-sys-b2ed4bcabf58ba67/lib-linux_raw_sys`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   9: cargo::ops::cargo_compile::compile_ws
+  10: cargo::ops::cargo_compile::compile_with_exec
+  11: cargo::ops::cargo_compile::compile
+  12: cargo::commands::check::exec
+  13: <cargo::cli::Exec>::exec
+  14: cargo::main
+  15: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  16: std::rt::lang_start::<()>::{closure#0}
+  17: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  18: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  19: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  20: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  21: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  22: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  23: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  24: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  25: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  26: main
+  27: <unknown>
+  28: __libc_start_main
+  29: <unknown>
+   0.359508374s  INFO prepare_target{force=false package_id=httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core) target="test_session_upgrade"}: cargo::core::compiler::fingerprint: fingerprint error for httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core)/Check { test: true }/TargetInner { kind: "test", name: "test_session_upgrade", benched: false, ..: with_path("/l2l/dst/httpie-xh/httpie-core/tests/test_session_upgrade.rs", Edition2021) }
+   0.359530724s  INFO prepare_target{force=false package_id=httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core) target="test_session_upgrade"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-core-f25cf65553249275/test-integration-test-test_session_upgrade`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: <cargo::cli::Exec>::exec
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  15: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  16: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  17: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  18: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  19: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  20: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  21: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  23: main
+  24: <unknown>
+  25: __libc_start_main
+  26: <unknown>
+   0.360510583s  INFO prepare_target{force=false package_id=httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output) target="httpie_output"}: cargo::core::compiler::fingerprint: dependency on `nu_ansi_term` is newer than we are 1769905387.269573218s > 1769905386.797574106s "/l2l/dst/httpie-xh/httpie-output"
+   0.361764123s  INFO prepare_target{force=false package_id=httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output) target="httpie_output"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("httpie_output", ["lib"], "/l2l/dst/httpie-xh/httpie-output/src/lib.rs", Edition2021) }
+   0.361787293s  INFO prepare_target{force=false package_id=httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output) target="httpie_output"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "nu_ansi_term", dep_mtime: FileTime { seconds: 1769905387, nanos: 269573218 }, max_mtime: FileTime { seconds: 1769905386, nanos: 797574106 } })
+   0.362402443s  INFO prepare_target{force=false package_id=httpie-plugins v0.1.0 (/l2l/dst/httpie-xh/httpie-plugins) target="httpie_plugins"}: cargo::core::compiler::fingerprint: fingerprint error for httpie-plugins v0.1.0 (/l2l/dst/httpie-xh/httpie-plugins)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("httpie_plugins", ["lib"], "/l2l/dst/httpie-xh/httpie-plugins/src/lib.rs", Edition2021) }
+   0.362432203s  INFO prepare_target{force=false package_id=httpie-plugins v0.1.0 (/l2l/dst/httpie-xh/httpie-plugins) target="httpie_plugins"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-plugins-10f1fda7dae6ef37/test-lib-httpie_plugins`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: <cargo::cli::Exec>::exec
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  15: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  16: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  17: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  18: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  19: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  20: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  21: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  23: main
+  24: <unknown>
+  25: __libc_start_main
+  26: <unknown>
+    Checking http v1.4.0
+    Checking rustls-pki-types v1.14.0
+    Checking serde_core v1.0.228
+    Checking getrandom v0.2.17
+    Checking futures-util v0.3.31
+    Checking httparse v1.10.1
+    Checking deranged v0.5.5
+    Checking futures-channel v0.3.31
+    Checking form_urlencoded v1.2.2
+    Checking zerofrom v0.1.6
+    Checking bitflags v2.10.0
+    Checking tracing v0.1.44
+    Checking mime_guess v2.0.5
+    Checking dirs-sys v0.4.1
+    Checking miniz_oxide v0.8.9
+    Checking num-traits v0.2.19
     Checking ring v0.17.14
-    Checking httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output)
+    Checking yoke v0.8.1
+    Checking anstyle-parse v0.2.7
+    Checking thiserror v1.0.69
+    Checking directories v5.0.1
+    Checking linux-raw-sys v0.11.0
+    Checking getrandom v0.3.4
+    Checking fastrand v2.3.0
+    Checking anstream v0.6.21
+    Checking webpki-roots v1.0.5
+    Checking zerovec v0.11.5
+    Checking zerotrie v0.2.3
+    Checking clap_builder v4.5.56
+    Checking flate2 v1.1.8
+    Checking rustix v1.1.3
+    Checking chrono v0.4.43
+    Checking tinystr v0.8.2
+    Checking potential_utf v0.1.4
+    Checking http-body v1.0.1
+    Checking icu_collections v2.1.1
+    Checking hyper v1.8.1
+    Checking http-body-util v0.1.3
+    Checking icu_locale_core v2.1.1
+    Checking time v0.3.46
     Checking rustls-webpki v0.103.9
+    Checking icu_provider v2.1.1
     Checking rustls v0.23.36
+    Checking tempfile v3.24.0
+    Checking icu_normalizer v2.1.1
+    Checking icu_properties v2.1.2
+    Checking serde v1.0.228
+    Checking serde_json v1.0.149
+    Checking clap v4.5.56
+    Checking serde_urlencoded v0.7.1
+    Checking cookie v0.18.1
+    Checking hyper-util v0.1.19
+    Checking tower v0.5.3
+    Checking httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output)
+    Checking idna_adapter v1.2.1
+    Checking idna v1.1.0
+    Checking tower-http v0.6.8
+    Checking url v2.5.8
+    Checking publicsuffix v2.3.0
+    Checking cookie_store v0.22.0
     Checking tokio-rustls v0.26.4
     Checking hyper-rustls v0.27.7
     Checking reqwest v0.12.28
     Checking httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core)
     Checking httpie-plugins v0.1.0 (/l2l/dst/httpie-xh/httpie-plugins)
     Checking httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 8.51s
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 8.04s

@@ -1,9 +1,19 @@
 use anyhow::Result;
 use httpie_cli::args::Args;
+use httpie_core::internal::{check_updates, is_daemon_mode, maybe_fetch_updates, run_daemon_task};
 use httpie_core::{Config, HttpClient};
 use httpie_output::OutputWriter;
 
 fn main() {
+    // Check for daemon mode first
+    let raw_args: Vec<String> = std::env::args().skip(1).collect();
+    if is_daemon_mode(&raw_args) {
+        match run_daemon_task(&raw_args) {
+            Ok(code) => std::process::exit(code),
+            Err(_) => std::process::exit(1),
+        }
+    }
+
     if let Err(e) = run() {
         eprintln!("Error: {}", e);
         std::process::exit(1);
@@ -22,6 +32,12 @@ fn run() -> Result<()> {
 
     // Parse arguments with default options from config
     let args = Args::parse_with_defaults(&config.default_options)?;
+
+    // Check for updates and display warning if needed
+    let _ = check_updates();
+
+    // Trigger background update fetch if needed
+    maybe_fetch_updates();
 
     // Build the request
     let mut request_builder =
