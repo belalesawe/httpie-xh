@@ -1,0 +1,1 @@
+/l2l/dst/httpie-xh/target/release/libhttpie_core.rlib: /l2l/dst/httpie-xh/httpie-core/src/client.rs /l2l/dst/httpie-xh/httpie-core/src/config.rs /l2l/dst/httpie-xh/httpie-core/src/error.rs /l2l/dst/httpie-xh/httpie-core/src/lib.rs /l2l/dst/httpie-xh/httpie-core/src/models.rs /l2l/dst/httpie-xh/httpie-core/src/request.rs
