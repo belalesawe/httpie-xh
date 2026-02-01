@@ -3,8 +3,8 @@
 //! This module handles the execution of daemonized tasks, dispatching
 //! to the appropriate handler based on the task ID.
 
-use anyhow::Result;
 use super::update_warnings;
+use anyhow::Result;
 
 /// Check if the given arguments indicate daemon mode
 pub fn is_daemon_mode(args: &[String]) -> bool {
@@ -16,7 +16,8 @@ pub fn is_daemon_mode(args: &[String]) -> bool {
 /// This function is called when the program is invoked with `--daemon` flag.
 /// It dispatches to the appropriate task handler based on the task_id.
 pub fn run_daemon_task(args: &[String]) -> Result<i32> {
-    let task_id = args.first()
+    let task_id = args
+        .first()
         .ok_or_else(|| anyhow::anyhow!("No task ID provided"))?;
 
     // Suppress all output in daemon mode

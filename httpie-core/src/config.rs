@@ -44,8 +44,10 @@ impl Config {
     /// Load configuration from a specific path
     pub fn load_from(path: &Path) -> Result<Self> {
         if !path.exists() {
-            let mut config = Config::default();
-            config.version_info_file = Self::get_version_info_path();
+            let config = Config {
+                version_info_file: Self::get_version_info_path(),
+                ..Default::default()
+            };
             return Ok(config);
         }
 
@@ -66,45 +68,69 @@ impl Config {
     }
 
     /// Get the default configuration file path
+    ///
+    /// This follows the same logic as Python HTTPie's config.py:
+    /// 1. HTTPIE_CONFIG_DIR environment variable
+    /// 2. Windows: %APPDATA%/httpie
+    /// 3. Unix: Legacy ~/.httpie if it exists
+    /// 4. Unix: XDG_CONFIG_HOME/httpie or ~/.config/httpie
     pub fn get_config_path() -> PathBuf {
-        // Check environment variable first
+        Self::get_default_config_dir().join("config.json")
+    }
+
+    /// Get the default configuration directory
+    pub fn get_default_config_dir() -> PathBuf {
+        // 1. Explicitly set through environment variable
         if let Ok(config_dir) = std::env::var("HTTPIE_CONFIG_DIR") {
-            return PathBuf::from(config_dir).join("config.json");
+            return PathBuf::from(config_dir);
         }
 
-        // Use platform-specific config directory
-        if let Some(config_dir) = directories::ProjectDirs::from("", "", "httpie") {
-            return config_dir.config_dir().join("config.json");
+        // 2. Windows: use APPDATA
+        #[cfg(target_os = "windows")]
+        {
+            if let Some(config_dir) = directories::BaseDirs::new() {
+                // On Windows, use the roaming app data directory
+                return config_dir.config_dir().join("httpie");
+            }
         }
 
-        // Fallback to home directory
-        if let Some(home_dir) = directories::BaseDirs::new() {
-            return home_dir.home_dir().join(".httpie").join("config.json");
+        // 3. Unix: Check for legacy ~/.httpie directory
+        #[cfg(not(target_os = "windows"))]
+        {
+            if let Some(home_dir) = directories::BaseDirs::new() {
+                let legacy_dir = home_dir.home_dir().join(".httpie");
+                if legacy_dir.exists() {
+                    return legacy_dir;
+                }
+            }
+        }
+
+        // 4. Unix: Use XDG_CONFIG_HOME or ~/.config
+        #[cfg(not(target_os = "windows"))]
+        {
+            // Check XDG_CONFIG_HOME environment variable
+            if let Ok(xdg_config_home) = std::env::var("XDG_CONFIG_HOME") {
+                return PathBuf::from(xdg_config_home).join("httpie");
+            }
+
+            // Default to ~/.config/httpie
+            if let Some(home_dir) = directories::BaseDirs::new() {
+                return home_dir.home_dir().join(".config").join("httpie");
+            }
         }
 
         // Last resort fallback
-        PathBuf::from(".httpie/config.json")
+        PathBuf::from(".httpie")
     }
 
     /// Get the version info file path
     pub fn get_version_info_path() -> PathBuf {
-        // Check environment variable first
-        if let Ok(config_dir) = std::env::var("HTTPIE_CONFIG_DIR") {
-            return PathBuf::from(config_dir).join("version_info.json");
-        }
+        Self::get_default_config_dir().join("version_info.json")
+    }
 
-        // Use platform-specific config directory
-        if let Some(config_dir) = directories::ProjectDirs::from("", "", "httpie") {
-            return config_dir.config_dir().join("version_info.json");
-        }
-
-        // Fallback to home directory
-        if let Some(home_dir) = directories::BaseDirs::new() {
-            return home_dir.home_dir().join(".httpie").join("version_info.json");
-        }
-
-        // Last resort fallback
-        PathBuf::from(".httpie/version_info.json")
+    /// Get the sessions directory path
+    pub fn get_sessions_dir() -> PathBuf {
+        Self::get_default_config_dir().join("sessions")
     }
 
     /// Save configuration to the default location

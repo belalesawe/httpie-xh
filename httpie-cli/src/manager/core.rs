@@ -76,22 +76,18 @@ fn dispatch_plugin_action(action: &PluginAction, debug: bool) -> ExitStatus {
 fn dispatch_cli_action(action: &CliAction, debug: bool) -> ExitStatus {
     match action {
         CliAction::Plugins { action } => dispatch_plugin_action(action, debug),
-        CliAction::Sessions { action } => {
-            match action {
-                SessionAction::Upgrade { hostname, session, bind_cookies } => {
-                    sessions::upgrade_session(hostname, session, *bind_cookies, debug)
-                }
-                SessionAction::UpgradeAll { bind_cookies } => {
-                    sessions::upgrade_all_sessions(*bind_cookies, debug)
-                }
+        CliAction::Sessions { action } => match action {
+            SessionAction::Upgrade {
+                hostname,
+                session,
+                bind_cookies,
+            } => sessions::upgrade_session(hostname, session, *bind_cookies, debug),
+            SessionAction::UpgradeAll { bind_cookies } => {
+                sessions::upgrade_all_sessions(*bind_cookies, debug)
             }
-        }
-        CliAction::ExportArgs { format } => {
-            export_args::export_args_command(format, debug)
-        }
-        CliAction::CheckUpdates => {
-            check_updates::check_updates_command(debug)
-        }
+        },
+        CliAction::ExportArgs { format } => export_args::export_args_command(format, debug),
+        CliAction::CheckUpdates => check_updates::check_updates_command(debug),
     }
 }
 

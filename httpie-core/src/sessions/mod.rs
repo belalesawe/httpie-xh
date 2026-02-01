@@ -7,12 +7,12 @@
 
 pub mod legacy;
 
+use anyhow::{Context, Result};
+use serde::{Deserialize, Serialize};
+use serde_json::Value;
 use std::collections::HashMap;
 use std::fs;
 use std::path::{Path, PathBuf};
-use serde::{Deserialize, Serialize};
-use serde_json::Value;
-use anyhow::{Context, Result};
 
 use crate::Config;
 
@@ -119,7 +119,8 @@ impl Default for Session {
 /// Get the sessions directory path
 pub fn get_sessions_dir() -> Result<PathBuf> {
     let config_path = Config::get_config_path();
-    let config_dir = config_path.parent()
+    let config_dir = config_path
+        .parent()
         .ok_or_else(|| anyhow::anyhow!("Invalid config path"))?;
     Ok(config_dir.join(SESSIONS_DIR_NAME))
 }
@@ -127,7 +128,9 @@ pub fn get_sessions_dir() -> Result<PathBuf> {
 /// Get a specific session file path
 pub fn get_session_path(hostname: &str, session_name: &str) -> Result<PathBuf> {
     let sessions_dir = get_sessions_dir()?;
-    Ok(sessions_dir.join(hostname).join(format!("{}.json", session_name)))
+    Ok(sessions_dir
+        .join(hostname)
+        .join(format!("{}.json", session_name)))
 }
 
 /// Load a session by hostname and name
@@ -146,7 +149,8 @@ pub fn load_session(hostname: &str, session_name: &str) -> Result<Session> {
 pub fn materialize_headers(headers: &Value) -> Value {
     match headers {
         Value::Object(map) => {
-            let list: Vec<Value> = map.iter()
+            let list: Vec<Value> = map
+                .iter()
                 .map(|(name, value)| {
                     serde_json::json!({
                         "name": name,

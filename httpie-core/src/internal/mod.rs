@@ -14,6 +14,4 @@ pub mod update_warnings;
 pub use build_channel::BUILD_CHANNEL;
 pub use daemon_runner::{is_daemon_mode, run_daemon_task};
 pub use daemons::spawn_daemon;
-pub use update_warnings::{
-    check_updates, fetch_updates, get_update_status, maybe_fetch_updates,
-};
+pub use update_warnings::{check_updates, fetch_updates, get_update_status, maybe_fetch_updates};

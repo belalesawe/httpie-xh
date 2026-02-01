@@ -28,15 +28,15 @@ use std::process::Command;
 pub fn spawn_daemon(task: &str) -> Result<()> {
     // For the Rust implementation, we'll use a simpler approach:
     // spawn the same binary with daemon mode args in the background
-    
+
     // Get the current executable path
     let current_exe = env::current_exe()?;
-    
+
     // Build command with daemon arguments
     let mut cmd = Command::new(current_exe);
     cmd.arg(task);
     cmd.arg("--daemon");
-    
+
     // Platform-specific configuration
     #[cfg(windows)]
     {
@@ -47,18 +47,18 @@ pub fn spawn_daemon(task: &str) -> Result<()> {
         const CREATE_NEW_PROCESS_GROUP: u32 = 0x00000200;
         cmd.creation_flags(CREATE_NO_WINDOW | CREATE_NEW_PROCESS_GROUP);
     }
-    
+
     // Redirect stdout/stderr to null
     cmd.stdin(std::process::Stdio::null());
     cmd.stdout(std::process::Stdio::null());
     cmd.stderr(std::process::Stdio::null());
-    
+
     // Spawn the process and detach (don't wait for it)
     let _child = cmd.spawn()?;
-    
+
     // Note: We don't call wait() on the child, so it runs independently
     // The OS will clean up the process when it exits
-    
+
     Ok(())
 }
 
@@ -85,13 +85,13 @@ mod tests {
         // This test verifies that spawn_daemon returns quickly
         // We can't easily test the actual background execution without
         // complex test infrastructure, so we just verify it doesn't panic
-        
+
         // Note: This will try to spawn the test binary, which won't
         // handle the daemon args, but it shouldn't block or panic
         let start = std::time::Instant::now();
         let _ = spawn_daemon("test_task");
         let elapsed = start.elapsed();
-        
+
         // Should return almost immediately (< 1 second)
         assert!(elapsed.as_secs() < 1);
     }

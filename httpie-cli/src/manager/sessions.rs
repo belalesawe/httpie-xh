@@ -5,8 +5,9 @@
 //! - `httpie cli sessions upgrade-all` - Upgrade all sessions
 
 use httpie_core::sessions::{
-    Session, get_session_path, get_sessions_dir,
+    get_session_path, get_sessions_dir,
     legacy::{apply_fixes, is_version_greater},
+    Session,
 };
 
 use super::core::ExitStatus;
@@ -25,7 +26,10 @@ pub fn upgrade_session(
     debug: bool,
 ) -> ExitStatus {
     if debug {
-        eprintln!("Debug: Upgrading session '{}' @ '{}'", session_name, hostname);
+        eprintln!(
+            "Debug: Upgrading session '{}' @ '{}'",
+            session_name, hostname
+        );
         eprintln!("Debug: bind_cookies = {}", bind_cookies);
     }
 
@@ -56,7 +60,9 @@ pub fn upgrade_session(
     let current_version = env!("CARGO_PKG_VERSION");
 
     // Check if session needs upgrading
-    if !is_version_greater(current_version, session.version()) && session.version() == current_version {
+    if !is_version_greater(current_version, session.version())
+        && session.version() == current_version
+    {
         println!("'{}' @ '{}' is already up to date.", session_name, hostname);
         return ExitStatus::Success;
     }
@@ -75,7 +81,10 @@ pub fn upgrade_session(
             eprintln!("Error: Failed to save session: {}", e);
             return ExitStatus::Error;
         }
-        println!("Upgraded '{}' @ '{}' to v{}", session_name, hostname, current_version);
+        println!(
+            "Upgraded '{}' @ '{}' to v{}",
+            session_name, hostname, current_version
+        );
         return ExitStatus::Success;
     }
 
@@ -94,7 +103,10 @@ pub fn upgrade_session(
         eprintln!("Debug: Applied fixes: {:?}", applied_fixes);
     }
 
-    println!("Upgraded '{}' @ '{}' to v{}", session_name, hostname, current_version);
+    println!(
+        "Upgraded '{}' @ '{}' to v{}",
+        session_name, hostname, current_version
+    );
     ExitStatus::Success
 }
 

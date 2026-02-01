@@ -59,7 +59,7 @@ fn test_upgrade_mixed_format() {
     let fixes = apply_fixes(&mut session, "httpie.io", false, "3.2.2");
 
     // Should apply both cookie and header fixes
-    assert!(fixes.len() >= 1, "Should have applied at least one fix");
+    assert!(!fixes.is_empty(), "Should have applied at least one fix");
 
     // Both should be arrays now
     if session.cookies.is_object() {

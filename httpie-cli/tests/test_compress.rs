@@ -29,7 +29,7 @@ fn test_compress_basic() {
     assert_eq!(code, 0, "Expected success");
     // Should have Content-Encoding header when compressed
     assert!(
-        output.contains("Content-Encoding") || output.len() > 0,
+        output.contains("Content-Encoding") || !output.is_empty(),
         "Expected compression header or output"
     );
 }
