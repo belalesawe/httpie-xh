@@ -3,8 +3,8 @@
 //! This module handles the routing of manager commands to their respective
 //! implementations and provides error messaging.
 
-use crate::manager::cli::{CliAction, ManagerArgs, ManagerCommand, PluginAction};
-use crate::manager::plugins;
+use crate::manager::cli::{CliAction, ManagerArgs, ManagerCommand, PluginAction, SessionAction};
+use crate::manager::{check_updates, export_args, plugins, sessions};
 
 /// Message shown when user invokes `httpie` with HTTP request-like arguments
 pub const MSG_COMMAND_CONFUSION: &str = r#"This command is only for managing HTTPie plugins.
@@ -76,21 +76,21 @@ fn dispatch_plugin_action(action: &PluginAction, debug: bool) -> ExitStatus {
 fn dispatch_cli_action(action: &CliAction, debug: bool) -> ExitStatus {
     match action {
         CliAction::Plugins { action } => dispatch_plugin_action(action, debug),
-        CliAction::Sessions { action: _action } => {
-            // Session management will be implemented in a future task
-            eprintln!("Session management is not yet implemented in the Rust version.");
-            eprintln!("Session commands will be available in a future release.");
-            ExitStatus::Error
+        CliAction::Sessions { action } => {
+            match action {
+                SessionAction::Upgrade { hostname, session, bind_cookies } => {
+                    sessions::upgrade_session(hostname, session, *bind_cookies, debug)
+                }
+                SessionAction::UpgradeAll { bind_cookies } => {
+                    sessions::upgrade_all_sessions(*bind_cookies, debug)
+                }
+            }
         }
-        CliAction::ExportArgs { format: _format } => {
-            // Export args will be implemented in a future task
-            eprintln!("Export-args is not yet implemented in the Rust version.");
-            ExitStatus::Error
+        CliAction::ExportArgs { format } => {
+            export_args::export_args_command(format, debug)
         }
         CliAction::CheckUpdates => {
-            // Update check will be implemented in a future task
-            eprintln!("Update checking is not yet implemented in the Rust version.");
-            ExitStatus::Error
+            check_updates::check_updates_command(debug)
         }
     }
 }
