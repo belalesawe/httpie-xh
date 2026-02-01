@@ -110,12 +110,7 @@ fn test_offline_download() {
 
 #[test]
 fn test_offline_raw() {
-    let (output, code) = run_http(&[
-        "--offline",
-        "--raw",
-        "foo bar",
-        "https://example.com/foo",
-    ]);
+    let (output, code) = run_http(&["--offline", "--raw", "foo bar", "https://example.com/foo"]);
     assert_eq!(code, 0, "Expected success");
     assert!(output.contains("POST /foo"), "Expected POST with raw body");
     assert!(output.contains("foo bar"), "Expected raw body content");
@@ -149,7 +144,11 @@ fn test_offline_from_file() {
     file.write_all(b"test file content")
         .expect("Failed to write to temp file");
 
-    let (output, code) = run_http(&["--offline", "https://example.com/foo", &format!("@{}", temp_file)]);
+    let (output, code) = run_http(&[
+        "--offline",
+        "https://example.com/foo",
+        &format!("@{}", temp_file),
+    ]);
     assert_eq!(code, 0, "Expected success");
     assert!(output.contains("POST /foo"), "Expected POST with file");
     assert!(

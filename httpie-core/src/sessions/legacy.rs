@@ -4,8 +4,8 @@
 //! - v3.1.0: Cookie format migration (dict → list with domain binding)
 //! - v3.2.0: Header format migration (dict → list)
 
+use super::{materialize_headers, Session};
 use serde_json::Value;
-use super::{Session, materialize_headers};
 
 /// Fix cookie format for sessions older than v3.1.0
 ///
@@ -29,13 +29,15 @@ pub fn fix_cookie_format(session: &mut Session, hostname: &str, bind_cookies: bo
 
             // Handle domain binding for cookies without a domain
             if let Value::Object(ref mut cookie_obj) = cookie {
-                let domain = cookie_obj.get("domain")
+                let domain = cookie_obj
+                    .get("domain")
                     .and_then(|d| d.as_str())
                     .unwrap_or("");
 
                 if domain.is_empty() {
                     if bind_cookies {
-                        cookie_obj.insert("domain".to_string(), Value::String(hostname.to_string()));
+                        cookie_obj
+                            .insert("domain".to_string(), Value::String(hostname.to_string()));
                     } else {
                         // Mark as explicitly None for security
                         if let Some(rest) = cookie_obj.get_mut("rest") {
@@ -43,9 +45,12 @@ pub fn fix_cookie_format(session: &mut Session, hostname: &str, bind_cookies: bo
                                 rest_obj.insert("is_explicit_none".to_string(), Value::Bool(true));
                             }
                         } else {
-                            cookie_obj.insert("rest".to_string(), serde_json::json!({
-                                "is_explicit_none": true
-                            }));
+                            cookie_obj.insert(
+                                "rest".to_string(),
+                                serde_json::json!({
+                                    "is_explicit_none": true
+                                }),
+                            );
                         }
                     }
                 }
@@ -69,26 +74,29 @@ pub fn fix_header_format(session: &mut Session) {
 }
 
 /// Apply all necessary fixes based on session version
-pub fn apply_fixes(session: &mut Session, hostname: &str, bind_cookies: bool, _target_version: &str) -> Vec<String> {
+pub fn apply_fixes(
+    session: &mut Session,
+    hostname: &str,
+    bind_cookies: bool,
+    _target_version: &str,
+) -> Vec<String> {
     let mut applied_fixes = Vec::new();
 
     // Check session version and apply fixes
     let session_version = session.version().to_string();
 
     // Fix cookie format (v3.1.0)
-    if is_version_greater("3.1.0", &session_version) {
-        if matches!(&session.cookies, Value::Object(_)) {
-            fix_cookie_format(session, hostname, bind_cookies);
-            applied_fixes.push("Cookie format (v3.1.0)".to_string());
-        }
+    if is_version_greater("3.1.0", &session_version) && matches!(&session.cookies, Value::Object(_))
+    {
+        fix_cookie_format(session, hostname, bind_cookies);
+        applied_fixes.push("Cookie format (v3.1.0)".to_string());
     }
 
     // Fix header format (v3.2.0)
-    if is_version_greater("3.2.0", &session_version) {
-        if matches!(&session.headers, Value::Object(_)) {
-            fix_header_format(session);
-            applied_fixes.push("Header format (v3.2.0)".to_string());
-        }
+    if is_version_greater("3.2.0", &session_version) && matches!(&session.headers, Value::Object(_))
+    {
+        fix_header_format(session);
+        applied_fixes.push("Header format (v3.2.0)".to_string());
     }
 
     applied_fixes
@@ -127,13 +135,15 @@ mod tests {
 
     #[test]
     fn test_fix_cookie_format() {
-        let mut session = Session::default();
-        session.cookies = serde_json::json!({
-            "sessionid": {
-                "value": "abc123",
-                "domain": ""
-            }
-        });
+        let mut session = Session {
+            cookies: serde_json::json!({
+                "sessionid": {
+                    "value": "abc123",
+                    "domain": ""
+                }
+            }),
+            ..Default::default()
+        };
 
         fix_cookie_format(&mut session, "example.com", true);
 
@@ -149,11 +159,13 @@ mod tests {
 
     #[test]
     fn test_fix_header_format() {
-        let mut session = Session::default();
-        session.headers = serde_json::json!({
-            "User-Agent": "HTTPie/1.0",
-            "Accept": "application/json"
-        });
+        let mut session = Session {
+            headers: serde_json::json!({
+                "User-Agent": "HTTPie/1.0",
+                "Accept": "application/json"
+            }),
+            ..Default::default()
+        };
 
         fix_header_format(&mut session);
 

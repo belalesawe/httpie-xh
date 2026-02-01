@@ -1,14 +1,23 @@
-use std::io::{self, Write};
+use std::io::{self, IsTerminal, Write};
 
 /// Writer for formatting and outputting HTTP request/response data
 pub struct OutputWriter {
     #[allow(dead_code)]
     colorize: bool,
+    verbose: bool,
 }
 
 impl OutputWriter {
     pub fn new(colorize: bool) -> Self {
-        Self { colorize }
+        Self {
+            colorize,
+            verbose: false,
+        }
+    }
+
+    pub fn with_verbose(mut self, verbose: bool) -> Self {
+        self.verbose = verbose;
+        self
     }
 
     /// Write a request to stdout
@@ -26,6 +35,12 @@ impl OutputWriter {
         body: &[u8],
     ) -> io::Result<()> {
         let mut stdout = io::stdout();
+
+        // Add separator between request and response when in verbose mode and stdout is redirected
+        if self.verbose && !stdout.is_terminal() {
+            writeln!(stdout)?;
+            writeln!(stdout)?;
+        }
 
         // Status line
         writeln!(stdout, "HTTP/1.1 {}", status)?;

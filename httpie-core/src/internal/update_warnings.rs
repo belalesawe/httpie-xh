@@ -3,17 +3,17 @@
 //! This module provides functionality to check for HTTPie updates from the
 //! package index and display warnings when newer versions are available.
 
+use anyhow::Result;
+use chrono::{DateTime, Duration, Utc};
+use serde::{Deserialize, Serialize};
 use std::collections::HashMap;
 use std::fs;
 use std::io::{self, Read};
 use std::path::{Path, PathBuf};
-use anyhow::Result;
-use chrono::{DateTime, Duration, Utc};
-use serde::{Deserialize, Serialize};
 
-use crate::Config;
 use super::build_channel::BUILD_CHANNEL;
 use super::daemons::spawn_daemon;
+use crate::Config;
 
 /// URL to fetch latest version information
 pub const PACKAGE_INDEX_LINK: &str = "https://packages.httpie.io/latest.json";
@@ -105,7 +105,11 @@ pub fn fetch_updates(lazy: bool) {
 pub fn maybe_fetch_updates() {
     // Check if updates are disabled
     if let Ok(config) = Config::load() {
-        if config.get("disable_update_warnings").and_then(|v| v.as_bool()).unwrap_or(false) {
+        if config
+            .get("disable_update_warnings")
+            .and_then(|v| v.as_bool())
+            .unwrap_or(false)
+        {
             return;
         }
     }
@@ -176,7 +180,11 @@ pub fn get_update_status() -> String {
 pub fn check_updates() -> Result<()> {
     // Check if updates are disabled
     if let Ok(config) = Config::load() {
-        if config.get("disable_update_warnings").and_then(|v| v.as_bool()).unwrap_or(false) {
+        if config
+            .get("disable_update_warnings")
+            .and_then(|v| v.as_bool())
+            .unwrap_or(false)
+        {
             return Ok(());
         }
     }

@@ -36,8 +36,25 @@ impl HttpClient {
 
         let start = Instant::now();
 
-        // Build reqwest client
-        let client = reqwest::blocking::Client::builder()
+        // Build reqwest client with proxy support from environment variables
+        let mut client_builder = reqwest::blocking::Client::builder();
+
+        // Configure proxies from environment variables (HTTP_PROXY, HTTPS_PROXY, NO_PROXY)
+        // reqwest automatically reads these environment variables, but we need to explicitly
+        // enable this behavior
+        if let Ok(http_proxy) = std::env::var("HTTP_PROXY") {
+            if let Ok(proxy) = reqwest::Proxy::http(&http_proxy) {
+                client_builder = client_builder.proxy(proxy);
+            }
+        }
+        if let Ok(https_proxy) = std::env::var("HTTPS_PROXY") {
+            if let Ok(proxy) = reqwest::Proxy::https(&https_proxy) {
+                client_builder = client_builder.proxy(proxy);
+            }
+        }
+        // NO_PROXY is handled automatically by reqwest
+
+        let client = client_builder
             .build()
             .map_err(|e| Error::Network(format!("Failed to create client: {}", e)))?;
 
@@ -64,6 +81,16 @@ impl HttpClient {
         // Add body
         if let Some(body) = &request.body {
             req_builder = req_builder.body(body.clone());
+        } else if request.method == "OPTIONS" {
+            // For OPTIONS requests with explicit Content-Length but no body,
+            // provide an empty body to prevent reqwest from removing the header
+            if request
+                .headers
+                .keys()
+                .any(|k| k.eq_ignore_ascii_case("content-length"))
+            {
+                req_builder = req_builder.body(vec![]);
+            }
         }
 
         // Send request

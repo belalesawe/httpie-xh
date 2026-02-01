@@ -64,6 +64,14 @@ pub struct Args {
     #[arg(long)]
     pub no_color: bool,
 
+    /// Pretty print mode: none, all, colors, format (default: auto)
+    #[arg(long)]
+    pub pretty: Option<String>,
+
+    /// Output file path
+    #[arg(long, short = 'o')]
+    pub output: Option<String>,
+
     /// Download mode (placeholder for compatibility)
     #[arg(long, short = 'd')]
     pub download: bool,
@@ -71,6 +79,14 @@ pub struct Args {
     /// Debug mode - show extra information
     #[arg(long)]
     pub debug: bool,
+
+    /// Verbose mode - show request and response with separators
+    #[arg(long, short = 'v')]
+    pub verbose: bool,
+
+    /// Color mode: auto, always, never (default: auto)
+    #[arg(long)]
+    pub color: Option<String>,
 
     // Parsed data (not directly from CLI)
     #[arg(skip)]
@@ -118,7 +134,30 @@ impl Args {
         // Post-process items into headers and body
         args.process_items()?;
 
+        // Validate platform-specific constraints
+        args.validate_platform_constraints()?;
+
         Ok(args)
+    }
+
+    /// Validate platform-specific constraints
+    fn validate_platform_constraints(&self) -> Result<()> {
+        // On Windows, colorized output to files is not supported
+        #[cfg(target_os = "windows")]
+        {
+            if self.output.is_some() {
+                if let Some(pretty) = &self.pretty {
+                    if pretty == "all" {
+                        return Err(anyhow!(
+                            "Colorized output to a file is not supported on Windows. \
+                             Use --pretty=format to disable colors when using --output."
+                        ));
+                    }
+                }
+            }
+        }
+
+        Ok(())
     }
 
     /// Resolve the method and URL from positional arguments
@@ -146,7 +185,9 @@ impl Args {
                         return Err(anyhow!("URL is required for --raw mode"));
                     }
                 } else {
-                    return Err(anyhow!("Raw body and URL are required when specifying a method"));
+                    return Err(anyhow!(
+                        "Raw body and URL are required when specifying a method"
+                    ));
                 }
             } else {
                 // First arg is raw body, second is URL
@@ -202,9 +243,8 @@ impl Args {
         }
 
         for item in &self.items {
-            if item.starts_with('@') {
+            if let Some(file_path) = item.strip_prefix('@') {
                 // File upload (@file or @/path/to/file)
-                let file_path = &item[1..];
                 let content = if file_path.is_empty() {
                     // @ alone means read from stdin
                     let mut buffer = String::new();
@@ -251,7 +291,8 @@ impl Args {
                     let parts: Vec<&str> = item.splitn(2, '=').collect();
                     if parts.len() == 2 {
                         // Store as a "file" with empty filename to trigger multipart handling
-                        self.files.push((parts[0].to_string(), parts[1].as_bytes().to_vec()));
+                        self.files
+                            .push((parts[0].to_string(), parts[1].as_bytes().to_vec()));
                     }
                 } else {
                     body_parts.push(item.clone());

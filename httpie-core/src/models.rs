@@ -66,12 +66,17 @@ impl HttpRequest {
 
         output.push_str(&format!("{} {} HTTP/1.1\n", self.method, path));
 
-        // Host header
-        if let Some(host) = host_header {
-            output.push_str(&format!("Host: {}\n", host));
+        // Check if user provided a custom Host header
+        let has_custom_host = self.headers.keys().any(|k| k.eq_ignore_ascii_case("host"));
+
+        // Host header - only add auto-generated one if user didn't provide custom one
+        if !has_custom_host {
+            if let Some(host) = host_header {
+                output.push_str(&format!("Host: {}\n", host));
+            }
         }
 
-        // Other headers
+        // Other headers (including custom Host header if provided)
         for (key, value) in &self.headers {
             output.push_str(&format!("{}: {}\n", key, value));
         }

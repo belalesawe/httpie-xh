@@ -2,7 +2,7 @@ use std::process::Command;
 
 fn run_http(args: &[&str]) -> String {
     let output = Command::new("cargo")
-        .args(&["run", "--bin", "http", "--"])
+        .args(["run", "--bin", "http", "--"])
         .args(args)
         .output()
         .expect("Failed to execute command");

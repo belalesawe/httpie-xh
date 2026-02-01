@@ -2,7 +2,8 @@ use anyhow::Result;
 use httpie_cli::args::Args;
 use httpie_core::internal::{check_updates, is_daemon_mode, maybe_fetch_updates, run_daemon_task};
 use httpie_core::{Config, HttpClient};
-use httpie_output::OutputWriter;
+use httpie_output::{validate_output_file_colors, ColorMode, OutputWriter, PrettyMode};
+use std::path::Path;
 
 fn main() {
     // Check for daemon mode first
@@ -32,6 +33,32 @@ fn run() -> Result<()> {
 
     // Parse arguments with default options from config
     let args = Args::parse_with_defaults(&config.default_options)?;
+
+    // Parse pretty mode
+    let pretty_mode = if let Some(ref pretty_str) = args.pretty {
+        pretty_str
+            .parse::<PrettyMode>()
+            .map_err(|e| anyhow::anyhow!("Invalid pretty mode: {}", e))?
+    } else {
+        PrettyMode::All // Default
+    };
+
+    // Parse color mode
+    let _color_mode = if args.no_color {
+        ColorMode::Never
+    } else if let Some(ref color_str) = args.color {
+        color_str
+            .parse::<ColorMode>()
+            .map_err(|e| anyhow::anyhow!("Invalid color mode: {}", e))?
+    } else {
+        ColorMode::Auto
+    };
+
+    // Validate output file colors on Windows
+    if let Some(ref output_path) = args.output {
+        validate_output_file_colors(Some(Path::new(output_path)), pretty_mode)
+            .map_err(|e| anyhow::anyhow!("{}", e))?;
+    }
 
     // Check for updates and display warning if needed
     let _ = check_updates();
@@ -75,8 +102,8 @@ fn run() -> Result<()> {
     // Create HTTP client
     let client = HttpClient::new().offline(args.offline).show_meta(args.meta);
 
-    // Create output writer
-    let writer = OutputWriter::new(!args.no_color);
+    // Create output writer with verbose mode support
+    let writer = OutputWriter::new(!args.no_color).with_verbose(args.verbose);
 
     // In offline mode, just display the request
     if args.offline {
