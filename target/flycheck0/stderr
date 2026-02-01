@@ -1,0 +1,108 @@
+   0.200692429s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `build_script_build` is newer than we are 1769905232.853858650s > 1769899156.164880251s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ring-0.17.14"
+   0.201403019s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: dependency on `build_script_build` is newer than we are 1769905234.733855251s > 1769899157.608877635s "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustls-0.23.36"
+   0.203875139s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: stale: changed "/l2l/dst/httpie-xh/httpie-output/src/lib.rs"
+   0.203971179s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint:           (vs) "/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-output-8a43932ede315aec/dep-lib-httpie_output"
+   0.204013269s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint:                FileTime { seconds: 1769899036, nanos: 933096185 } < FileTime { seconds: 1769901525, nanos: 576547390 }
+   0.204595679s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: false }/TargetInner { ..: lib_target("httpie_cli", ["lib"], "/l2l/dst/httpie-xh/httpie-cli/src/lib.rs", Edition2021) }
+   0.204658859s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
+   0.210810298s  INFO prepare_target{force=false package_id=httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core) target="httpie_core"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("httpie_core", ["lib"], "/l2l/dst/httpie-xh/httpie-core/src/lib.rs", Edition2021) }
+   0.210874958s  INFO prepare_target{force=false package_id=httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core) target="httpie_core"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "reqwest" })
+   0.214288858s  INFO prepare_target{force=false package_id=reqwest v0.12.28 target="reqwest"}: cargo::core::compiler::fingerprint: fingerprint dirty for reqwest v0.12.28/Check { test: false }/TargetInner { ..: lib_target("reqwest", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/reqwest-0.12.28/src/lib.rs", Edition2021) }
+   0.214373178s  INFO prepare_target{force=false package_id=reqwest v0.12.28 target="reqwest"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "hyper_rustls" })
+   0.232965716s  INFO prepare_target{force=false package_id=hyper-rustls v0.27.7 target="hyper_rustls"}: cargo::core::compiler::fingerprint: fingerprint dirty for hyper-rustls v0.27.7/Check { test: false }/TargetInner { ..: lib_target("hyper_rustls", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-rustls-0.27.7/src/lib.rs", Edition2021) }
+   0.233063236s  INFO prepare_target{force=false package_id=hyper-rustls v0.27.7 target="hyper_rustls"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "tokio_rustls" })
+   0.235117256s  INFO prepare_target{force=false package_id=rustls v0.23.36 target="rustls"}: cargo::core::compiler::fingerprint: fingerprint dirty for rustls v0.23.36/Check { test: false }/TargetInner { ..: lib_target("rustls", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustls-0.23.36/src/lib.rs", Edition2021) }
+   0.235178076s  INFO prepare_target{force=false package_id=rustls v0.23.36 target="rustls"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "build_script_build", dep_mtime: FileTime { seconds: 1769905234, nanos: 733855251 }, max_mtime: FileTime { seconds: 1769899157, nanos: 608877635 } })
+   0.243181145s  INFO prepare_target{force=false package_id=ring v0.17.14 target="ring"}: cargo::core::compiler::fingerprint: fingerprint dirty for ring v0.17.14/Check { test: false }/TargetInner { ..: lib_target("ring", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ring-0.17.14/src/lib.rs", Edition2021) }
+   0.243224375s  INFO prepare_target{force=false package_id=ring v0.17.14 target="ring"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDependency { name: "build_script_build", dep_mtime: FileTime { seconds: 1769905232, nanos: 853858650 }, max_mtime: FileTime { seconds: 1769899156, nanos: 164880251 } })
+   0.245691835s  INFO prepare_target{force=false package_id=rustls-webpki v0.103.9 target="webpki"}: cargo::core::compiler::fingerprint: fingerprint dirty for rustls-webpki v0.103.9/Check { test: false }/TargetInner { ..: lib_target("webpki", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustls-webpki-0.103.9/src/lib.rs", Edition2021) }
+   0.245774595s  INFO prepare_target{force=false package_id=rustls-webpki v0.103.9 target="webpki"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "ring" })
+   0.246507655s  INFO prepare_target{force=false package_id=tokio-rustls v0.26.4 target="tokio_rustls"}: cargo::core::compiler::fingerprint: fingerprint dirty for tokio-rustls v0.26.4/Check { test: false }/TargetInner { ..: lib_target("tokio_rustls", ["lib"], "/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-rustls-0.26.4/src/lib.rs", Edition2021) }
+   0.246580475s  INFO prepare_target{force=false package_id=tokio-rustls v0.26.4 target="tokio_rustls"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "rustls" })
+   0.249592664s  INFO prepare_target{force=false package_id=httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output) target="httpie_output"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("httpie_output", ["lib"], "/l2l/dst/httpie-xh/httpie-output/src/lib.rs", Edition2021) }
+   0.249651604s  INFO prepare_target{force=false package_id=httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output) target="httpie_output"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleItem(ChangedFile { reference: "/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-output-8a43932ede315aec/dep-lib-httpie_output", reference_mtime: FileTime { seconds: 1769899036, nanos: 933096185 }, stale: "/l2l/dst/httpie-xh/httpie-output/src/lib.rs", stale_mtime: FileTime { seconds: 1769901525, nanos: 576547390 } }))
+   0.250367884s  INFO prepare_target{force=false package_id=httpie-plugins v0.1.0 (/l2l/dst/httpie-xh/httpie-plugins) target="httpie_plugins"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-plugins v0.1.0 (/l2l/dst/httpie-xh/httpie-plugins)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("httpie_plugins", ["lib"], "/l2l/dst/httpie-xh/httpie-plugins/src/lib.rs", Edition2021) }
+   0.250415884s  INFO prepare_target{force=false package_id=httpie-plugins v0.1.0 (/l2l/dst/httpie-xh/httpie-plugins) target="httpie_plugins"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "reqwest" })
+   0.251243794s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { ..: lib_target("httpie_cli", ["lib"], "/l2l/dst/httpie-xh/httpie-cli/src/lib.rs", Edition2021) }
+   0.251320934s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie_cli"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
+   0.252275364s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="http"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: false }/TargetInner { name: "http", doc: true, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/src/main.rs", Edition2021) }
+   0.252314054s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="http"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
+   0.253260954s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="http"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { name: "http", doc: true, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/src/main.rs", Edition2021) }
+   0.253318754s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="http"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
+   0.254205424s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: false }/TargetInner { name: "httpie", doc: true, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/src/bin/httpie.rs", Edition2021) }
+   0.254244194s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
+   0.255207954s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { name: "httpie", doc: true, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/src/bin/httpie.rs", Edition2021) }
+   0.255257963s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="httpie"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
+   0.256635533s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="https"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: false }/TargetInner { name: "https", doc: true, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/src/https.rs", Edition2021) }
+   0.256699394s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="https"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
+   0.257572233s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="https"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { name: "https", doc: true, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/src/https.rs", Edition2021) }
+   0.257592773s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="https"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
+   0.258774573s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_compress"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { kind: "test", name: "test_compress", benched: false, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/tests/test_compress.rs", Edition2021) }
+   0.258828093s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_compress"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
+   0.260215333s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_config"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { kind: "test", name: "test_config", benched: false, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/tests/test_config.rs", Edition2021) }
+   0.260269873s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_config"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
+   0.261871773s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_meta"}: cargo::core::compiler::fingerprint: fingerprint error for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { kind: "test", name: "test_meta", benched: false, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/tests/test_meta.rs", Edition2021) }
+   0.261946323s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_meta"}: cargo::core::compiler::fingerprint:     err: failed to read `/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-cli-f1b08fea78690b8a/test-integration-test-test_meta`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: <cargo::cli::Exec>::exec
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/core/src/ops/function.rs:287:21
+  15: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  16: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  17: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  18: std::rt::lang_start_internal::{{closure}}
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:175:24
+  19: std::panicking::catch_unwind::do_call
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:581:40
+  20: std::panicking::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panicking.rs:544:19
+  21: std::panic::catch_unwind
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal
+             at /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/rt.rs:171:5
+  23: main
+  24: <unknown>
+  25: __libc_start_main
+  26: <unknown>
+   0.311497438s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_offline"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)/Check { test: true }/TargetInner { kind: "test", name: "test_offline", benched: false, ..: with_path("/l2l/dst/httpie-xh/httpie-cli/tests/test_offline.rs", Edition2021) }
+   0.311599508s  INFO prepare_target{force=false package_id=httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli) target="test_offline"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "httpie_output" })
+   0.312887498s  INFO prepare_target{force=false package_id=httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core) target="httpie_core"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("httpie_core", ["lib"], "/l2l/dst/httpie-xh/httpie-core/src/lib.rs", Edition2021) }
+   0.312941368s  INFO prepare_target{force=false package_id=httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core) target="httpie_core"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "reqwest" })
+   0.313775468s  INFO prepare_target{force=false package_id=httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output) target="httpie_output"}: cargo::core::compiler::fingerprint: stale: changed "/l2l/dst/httpie-xh/httpie-output/src/lib.rs"
+   0.313806998s  INFO prepare_target{force=false package_id=httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output) target="httpie_output"}: cargo::core::compiler::fingerprint:           (vs) "/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-output-9a22d4b395522e04/dep-test-lib-httpie_output"
+   0.313823847s  INFO prepare_target{force=false package_id=httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output) target="httpie_output"}: cargo::core::compiler::fingerprint:                FileTime { seconds: 1769899036, nanos: 933096185 } < FileTime { seconds: 1769901525, nanos: 576547390 }
+   0.313991868s  INFO prepare_target{force=false package_id=httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output) target="httpie_output"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("httpie_output", ["lib"], "/l2l/dst/httpie-xh/httpie-output/src/lib.rs", Edition2021) }
+   0.314029268s  INFO prepare_target{force=false package_id=httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output) target="httpie_output"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleItem(ChangedFile { reference: "/l2l/dst/httpie-xh/target/debug/.fingerprint/httpie-output-9a22d4b395522e04/dep-test-lib-httpie_output", reference_mtime: FileTime { seconds: 1769899036, nanos: 933096185 }, stale: "/l2l/dst/httpie-xh/httpie-output/src/lib.rs", stale_mtime: FileTime { seconds: 1769901525, nanos: 576547390 } }))
+   0.314584517s  INFO prepare_target{force=false package_id=httpie-plugins v0.1.0 (/l2l/dst/httpie-xh/httpie-plugins) target="httpie_plugins"}: cargo::core::compiler::fingerprint: fingerprint dirty for httpie-plugins v0.1.0 (/l2l/dst/httpie-xh/httpie-plugins)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("httpie_plugins", ["lib"], "/l2l/dst/httpie-xh/httpie-plugins/src/lib.rs", Edition2021) }
+   0.314633308s  INFO prepare_target{force=false package_id=httpie-plugins v0.1.0 (/l2l/dst/httpie-xh/httpie-plugins) target="httpie_plugins"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "reqwest" })
+    Checking ring v0.17.14
+    Checking httpie-output v0.1.0 (/l2l/dst/httpie-xh/httpie-output)
+    Checking rustls-webpki v0.103.9
+    Checking rustls v0.23.36
+    Checking tokio-rustls v0.26.4
+    Checking hyper-rustls v0.27.7
+    Checking reqwest v0.12.28
+    Checking httpie-core v0.1.0 (/l2l/dst/httpie-xh/httpie-core)
+    Checking httpie-plugins v0.1.0 (/l2l/dst/httpie-xh/httpie-plugins)
+    Checking httpie-cli v0.1.0 (/l2l/dst/httpie-xh/httpie-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 8.51s
